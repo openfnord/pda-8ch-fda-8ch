@@ -1,0 +1,2 @@
+This project is licensed under CERN OHL v1.2 or any later version.
+https://www.ohwr.org/licenses/cern-ohl/license_versions/v1.2
