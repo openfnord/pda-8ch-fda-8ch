@@ -1,4 +1,4 @@
-update=Sat 21 Oct 2017 17:33:46 EEST
+update=Sat 21 Oct 2017 17:43:01 EEST
 version=1
 last_client=kicad
 [pcbnew]
