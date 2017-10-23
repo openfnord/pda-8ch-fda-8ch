@@ -379,4 +379,14 @@ Text Notes 10700 5000 2    60   ~ 0
 FRONT PANEL PWR LED\n1.85V 20mA -> R = 73 Ohms
 Text Notes 8200 4500 0    60   ~ 0
 Vout = 1.21 V (1 + R2/R1) + I_ADJ * R2\nI_ADJ = 3uA at 25C\n\n6k8\n3k9\nR2/R1 = 5k / 2k9  gives 3.31V
+Text Notes 7000 6400 0    60   ~ 0
+Copyright Anders E. E. Wallin 2017.\n\nThis documentation describes Open Hardware and is licensed under the CERN OHL v. 1.2.\n\nYou may redistribute and modify this documentation under the terms of the\nCERN OHL v.1.2. (http://ohwr.org/cernohl). This documentation is distributed\nWITHOUT ANY EXPRESS OR IMPLIED WARRANTY, INCLUDING OF\nMERCHANTABILITY, SATISFACTORY QUALITY AND FITNESS FOR A\nPARTICULAR PURPOSE. Please see the CERN OHL v.1.2 for applicable conditions
+Wire Notes Line
+	6950 5500 11150 5500
+Wire Notes Line
+	11150 5500 11150 6450
+Wire Notes Line
+	11150 6450 6950 6450
+Wire Notes Line
+	6950 6450 6950 5500
 $EndSCHEMATC

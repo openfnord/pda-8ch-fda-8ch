@@ -1,11 +1,11 @@
-(kicad_pcb (version 4) (host pcbnew 4.0.7-e1-6374~58~ubuntu16.04.1)
+(kicad_pcb (version 4) (host pcbnew 4.0.7-e2-6376~58~ubuntu16.04.1)
 
   (general
     (links 513)
     (no_connects 0)
     (area 59.899999 20.8 277.85 188.100001)
     (thickness 1.6)
-    (drawings 60)
+    (drawings 65)
     (tracks 2795)
     (zones 0)
     (modules 268)
@@ -6892,6 +6892,13 @@
       (xy 0.500964 -3.601424)) (layer F.SilkS) (width 0.01))
   )
 
+  (gr_line (start 35 190) (end 35 160) (layer Dwgs.User) (width 0.5))
+  (gr_line (start 145 190) (end 35 190) (layer Dwgs.User) (width 0.5))
+  (gr_line (start 145 160) (end 145 190) (layer Dwgs.User) (width 0.5))
+  (gr_line (start 35 160) (end 145 160) (layer Dwgs.User) (width 0.5))
+  (gr_text "Copyright Anders E. E. Wallin 2017.\n\nThis documentation describes Open Hardware and is licensed under the CERN OHL v. 1.2.\n\nYou may redistribute and modify this documentation under the terms of the\nCERN OHL v.1.2. (http://ohwr.org/cernohl). This documentation is distributed\nWITHOUT ANY EXPRESS OR IMPLIED WARRANTY, INCLUDING OF\nMERCHANTABILITY, SATISFACTORY QUALITY AND FITNESS FOR A\nPARTICULAR PURPOSE. Please see the CERN OHL v.1.2 for applicable conditions" (at 36 174) (layer Dwgs.User)
+    (effects (font (size 1.5 1.5) (thickness 0.3)) (justify left))
+  )
   (gr_line (start 117 67.5) (end 117 87.5) (layer Dwgs.User) (width 0.2))
   (gr_line (start 133 67.5) (end 133 87.5) (layer Dwgs.User) (width 0.2))
   (dimension 11 (width 0.3) (layer Dwgs.User)
