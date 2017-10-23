@@ -697,7 +697,7 @@ F 3 "" H 6100 4500 50  0000 C CNN
 $EndComp
 Wire Wire Line
 	6100 4500 6100 4400
-Text Notes 7150 5600 0    60   ~ 0
+Text Notes 8050 4000 0    60   ~ 0
 Vout = -1.22V(1+( R2/R1) \n+ I_ADJ*R2\n\n-5V: R1=12k1  R2=37k4
 $Comp
 L C C912
@@ -8642,4 +8642,14 @@ Text Notes 10150 1450 0    60   ~ 0
 +5.97 V
 Text Notes 10100 3800 0    60   ~ 0
 -5.99V
+Text Notes 7000 6500 0    60   ~ 0
+Copyright Anders E. E. Wallin 2017.\n\nThis documentation describes Open Hardware and is licensed under the CERN OHL v. 1.2.\n\nYou may redistribute and modify this documentation under the terms of the\nCERN OHL v.1.2. (http://ohwr.org/cernohl). This documentation is distributed\nWITHOUT ANY EXPRESS OR IMPLIED WARRANTY, INCLUDING OF\nMERCHANTABILITY, SATISFACTORY QUALITY AND FITNESS FOR A\nPARTICULAR PURPOSE. Please see the CERN OHL v.1.2 for applicable conditions
+Wire Notes Line
+	6950 5600 11150 5600
+Wire Notes Line
+	11150 5600 11150 6550
+Wire Notes Line
+	11150 6550 6950 6550
+Wire Notes Line
+	6950 6550 6950 5600
 $EndSCHEMATC

@@ -650,8 +650,8 @@ Wire Wire Line
 	6250 2650 6250 2950
 Text Notes 5750 3800 0    60   ~ 0
 100pF added to\nreduce gain-peaking
-Text Notes 5350 5950 0    60   ~ 0
-Suggestions for next version:\n- the long transmission line from U101 to output "rings". solved with 100pF cap, but is there a better way?\n- move voltage regulators far away from op-amps\n- provide LEDs indicating +/-6V rails are ok\n- matched-pair resistors where applicable?
+Text Notes 4350 5000 0    60   ~ 0
+Suggestions for next version:\n- the long transmission line from U101 to output "rings". solved with 100pF cap, but is there a better way?\n- DONE move voltage regulators far away from op-amps\n- DONE provide LEDs indicating +/-6V rails are ok\n- matched-pair resistors where applicable?
 Connection ~ 6250 2650
 $Comp
 L Conn_Coaxial J102
@@ -703,4 +703,14 @@ F 3 "" H 3050 1450 50  0001 C CNN
 	1    3050 1450
 	0    1    1    0   
 $EndComp
+Text Notes 7000 6450 0    60   ~ 0
+Copyright Anders E. E. Wallin 2017.\n\nThis documentation describes Open Hardware and is licensed under the CERN OHL v. 1.2.\n\nYou may redistribute and modify this documentation under the terms of the\nCERN OHL v.1.2. (http://ohwr.org/cernohl). This documentation is distributed\nWITHOUT ANY EXPRESS OR IMPLIED WARRANTY, INCLUDING OF\nMERCHANTABILITY, SATISFACTORY QUALITY AND FITNESS FOR A\nPARTICULAR PURPOSE. Please see the CERN OHL v.1.2 for applicable conditions
+Wire Notes Line
+	6950 5550 11150 5550
+Wire Notes Line
+	11150 5550 11150 6500
+Wire Notes Line
+	11150 6500 6950 6500
+Wire Notes Line
+	6950 6500 6950 5550
 $EndSCHEMATC
