@@ -1,11 +1,11 @@
-(kicad_pcb (version 4) (host pcbnew 4.0.6)
+(kicad_pcb (version 4) (host pcbnew 4.0.7-e2-6376~58~ubuntu16.04.1)
 
   (general
     (links 623)
     (no_connects 0)
-    (area 49.949999 62.949999 220.050001 133.050001)
+    (area 37.864287 22.775 253.85 166.35)
     (thickness 1.6)
-    (drawings 77)
+    (drawings 82)
     (tracks 905)
     (zones 0)
     (modules 420)
@@ -10240,6 +10240,13 @@
       (net 1 GND) (zone_connect 2))
   )
 
+  (gr_line (start 15 195) (end 15 168) (layer Dwgs.User) (width 0.5))
+  (gr_line (start 122 195) (end 15 195) (layer Dwgs.User) (width 0.5))
+  (gr_line (start 122 168) (end 122 195) (layer Dwgs.User) (width 0.5))
+  (gr_line (start 15 168) (end 122 168) (layer Dwgs.User) (width 0.5))
+  (gr_text "Copyright Anders E. E. Wallin 2017.\n\nThis documentation describes Open Hardware and is licensed under the CERN OHL v. 1.2.\n\nYou may redistribute and modify this documentation under the terms of the\nCERN OHL v.1.2. (http://ohwr.org/cernohl). This documentation is distributed\nWITHOUT ANY EXPRESS OR IMPLIED WARRANTY, INCLUDING OF\nMERCHANTABILITY, SATISFACTORY QUALITY AND FITNESS FOR A\nPARTICULAR PURPOSE. Please see the CERN OHL v.1.2 for applicable conditions" (at 16 182) (layer Dwgs.User)
+    (effects (font (size 1.5 1.5) (thickness 0.3)) (justify left))
+  )
   (gr_text "center of SMA-connector is 6.35mm up from PCB topside\nposition light-hole for LED 5.35mm down from SMA-center" (at 210.5 25.25) (layer Dwgs.User)
     (effects (font (size 1.5 1.5) (thickness 0.3)))
   )
