@@ -1011,19 +1011,19 @@ Wire Wire Line
 Text Label 6500 3100 0    60   ~ 0
 op2
 Text Label 6400 2500 0    60   ~ 0
-op4
+op3
 Wire Wire Line
 	8600 2000 6450 2000
 Wire Wire Line
 	6450 2000 6450 2500
 Text Label 6400 2650 0    60   ~ 0
-op5
+op4
 Wire Wire Line
 	8600 1900 6600 1900
 Wire Wire Line
 	6600 1900 6600 2650
-Text Label 6450 2950 0    60   ~ 0
-op6
+Text Label 6500 2950 0    60   ~ 0
+op5
 Wire Wire Line
 	8600 2500 6950 2500
 Wire Wire Line
@@ -1035,7 +1035,7 @@ Wire Wire Line
 Wire Wire Line
 	7450 2800 6300 2800
 Text Label 6500 2800 0    60   ~ 0
-op7
+op6
 Wire Wire Line
 	8600 3050 7300 3050
 Wire Wire Line
@@ -1056,8 +1056,8 @@ Text Notes 1400 2500 0    60   ~ 0
 1R
 Text Label 5700 4400 0    60   ~ 0
 BLINK
-Text Notes 6400 4250 0    60   ~ 0
-FRONT PANEL 1PPS LED
+Text Notes 6400 4200 0    60   ~ 0
+FRONT PANEL 1PPS LED\nmount standard SMD lide side-ways, or find side-output SMD LED(?)
 Text Notes 1500 5600 0    60   ~ 0
 230VAC to 5VDC "brick" SMSP supply\nfor 3V3 low noise linear regulator
 Text Notes 3100 1000 0    60   ~ 0
@@ -1072,4 +1072,8 @@ Wire Notes Line
 	11150 6450 6900 6450
 Wire Notes Line
 	6900 6450 6900 5500
+Text Label 6500 3550 0    60   ~ 0
+op8
+Text Label 6500 3250 0    60   ~ 0
+op7
 $EndSCHEMATC
