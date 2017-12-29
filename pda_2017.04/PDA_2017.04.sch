@@ -954,7 +954,7 @@ L LED D102
 U 1 1 58E47336
 P 6500 4400
 F 0 "D102" H 6500 4500 50  0000 C CNN
-F 1 "LED" H 6500 4300 50  0000 C CNN
+F 1 "LED_SMD" H 6500 4300 50  0000 C CNN
 F 2 "LEDs:LED_0805" H 6500 4400 50  0001 C CNN
 F 3 "" H 6500 4400 50  0001 C CNN
 	1    6500 4400
@@ -1056,8 +1056,8 @@ Text Notes 1400 2500 0    60   ~ 0
 1R
 Text Label 5700 4400 0    60   ~ 0
 BLINK
-Text Notes 6400 4200 0    60   ~ 0
-FRONT PANEL 1PPS LED\nmount standard SMD lide side-ways, or find side-output SMD LED(?)
+Text Notes 6950 4100 0    60   ~ 0
+FRONT PANEL 1PPS LED\nmount standard SMD lide side-ways, or find side-output SMD LED(?)\nALT: thru-hole 100mil LED, e.g. digikey 1497-1359-ND
 Text Notes 1500 5600 0    60   ~ 0
 230VAC to 5VDC "brick" SMSP supply\nfor 3V3 low noise linear regulator
 Text Notes 3100 1000 0    60   ~ 0
@@ -1076,4 +1076,25 @@ Text Label 6500 3550 0    60   ~ 0
 op8
 Text Label 6500 3250 0    60   ~ 0
 op7
+$Comp
+L LED D103
+U 1 1 5A4676F3
+P 6500 4150
+F 0 "D103" H 6500 4250 50  0000 C CNN
+F 1 "LED_ALT" H 6500 4050 50  0000 C CNN
+F 2 "LEDs:LED_SideEmitter_Rectangular_W4.5mm_H1.6mm" H 6500 4150 50  0001 C CNN
+F 3 "" H 6500 4150 50  0001 C CNN
+	1    6500 4150
+	-1   0    0    1   
+$EndComp
+Wire Wire Line
+	6350 4150 6250 4150
+Wire Wire Line
+	6250 4150 6250 4400
+Connection ~ 6250 4400
+Wire Wire Line
+	6650 4150 6750 4150
+Wire Wire Line
+	6750 4150 6750 4400
+Connection ~ 6750 4400
 $EndSCHEMATC
