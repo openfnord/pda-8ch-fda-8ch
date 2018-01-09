@@ -1,5 +1,4 @@
 EESchema Schematic File Version 2
-LIBS:fda_2017.03-rescue
 LIBS:power
 LIBS:device
 LIBS:transistors
@@ -30,7 +29,6 @@ LIBS:atmel
 LIBS:contrib
 LIBS:valves
 LIBS:aw
-LIBS:fda_2017.03-cache
 EELAYER 25 0
 EELAYER END
 $Descr A4 11693 8268
@@ -651,7 +649,7 @@ Wire Wire Line
 Text Notes 5750 3800 0    60   ~ 0
 100pF added to\nreduce gain-peaking
 Text Notes 4350 5000 0    60   ~ 0
-Suggestions for next version:\n- the long transmission line from U101 to output "rings". solved with 100pF cap, but is there a better way?\n- DONE move voltage regulators far away from op-amps\n- DONE provide LEDs indicating +/-6V rails are ok\n- matched-pair resistors where applicable?
+Suggestions for next version:\n- the long transmission line from U101 to output "rings". solved with 100pF cap, but is there a better way?\n- matched-pair resistors where applicable?
 Connection ~ 6250 2650
 $Comp
 L Conn_Coaxial J102

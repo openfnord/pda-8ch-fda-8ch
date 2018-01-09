@@ -1,5 +1,4 @@
 EESchema Schematic File Version 2
-LIBS:fda_2017.03-rescue
 LIBS:power
 LIBS:device
 LIBS:transistors
@@ -30,7 +29,6 @@ LIBS:atmel
 LIBS:contrib
 LIBS:valves
 LIBS:aw
-LIBS:fda_2017.03-cache
 EELAYER 25 0
 EELAYER END
 $Descr A4 11693 8268
