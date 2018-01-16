@@ -3,7 +3,7 @@
   (general
     (links 623)
     (no_connects 0)
-    (area 49.949999 62.949999 220.050001 133.050001)
+    (area 14.749999 21.525 277.357142 195.250001)
     (thickness 1.6)
     (drawings 83)
     (tracks 903)
@@ -19,6 +19,7 @@
     (rev 2017.03)
     (comment 1 "Anders Wallin (anders.e.e.wallin \"at\" gmail.com)")
     (comment 2 "- Addded through-hole LEDs. Moved LEDs outwards to 16mm pitch spacing")
+    (comment 3 "- Revise dc-rail LCR-filter components for input op-amp")
   )
 
   (layers
@@ -72,7 +73,7 @@
     (aux_axis_origin 0 0)
     (visible_elements 7FFEFFFF)
     (pcbplotparams
-      (layerselection 0x010e0_80000001)
+      (layerselection 0x010f0_80000001)
       (usegerberextensions false)
       (excludeedgelayer true)
       (linewidth 0.150000)
@@ -10210,7 +10211,7 @@
   (gr_text +6V (at 75 114.5) (layer F.SilkS) (tstamp 586FCA5E)
     (effects (font (size 1 1) (thickness 0.25)))
   )
-  (gr_text -6V (at 196.5 114.5) (layer F.SilkS) (tstamp 586FCA36)
+  (gr_text -6V (at 195.75 114.5) (layer F.SilkS) (tstamp 586FCA36)
     (effects (font (size 1 1) (thickness 0.25)))
   )
   (gr_text 3 (at 113 79) (layer F.SilkS) (tstamp 586FC98E)

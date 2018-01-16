@@ -1,4 +1,4 @@
-update=Mon 23 Oct 2017 19:56:49 EEST
+update=ti 16. tammikuuta 2018 10.19.23
 version=1
 last_client=kicad
 [general]
