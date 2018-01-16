@@ -1,4 +1,4 @@
-update=Mon 23 Oct 2017 20:06:34 EEST
+update=ti 16. tammikuuta 2018 10.28.38
 version=1
 last_client=kicad
 [pcbnew]
