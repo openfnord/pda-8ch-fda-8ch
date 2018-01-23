@@ -29,6 +29,7 @@ LIBS:atmel
 LIBS:contrib
 LIBS:valves
 LIBS:aw
+LIBS:PDA_2017.04-cache
 EELAYER 25 0
 EELAYER END
 $Descr A4 11693 8268
@@ -111,8 +112,8 @@ F 3 "" H 2650 1800 60  0000 C CNN
 	1    2650 1800
 	-1   0    0    -1  
 $EndComp
-Text Notes 2200 3500 0    60   ~ 0
-9621261 \n\nTDK  ZJYS51R5-2PT-01  \nCHOKE, COMMON MODE, \n2X200Z 
+Text Notes 1800 4050 0    60   ~ 0
+Obsolete:\nFarnell 9621261 \nTDK  ZJYS51R5-2PT-01  \n\nReplacement:\nBourns  SRF0905-100Y \nDigikey SRF0905-100YCT-ND\n"10µH @ 1kHz 2 Line Common Mode Choke Surface Mount 200 Ohms @ 20MHz 1.6A DCR 80 mOhm "
 Text Notes 2650 1550 0    60   ~ 0
 DC-supply
 $Comp
