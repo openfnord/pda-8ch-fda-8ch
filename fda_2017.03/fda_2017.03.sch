@@ -715,5 +715,5 @@ Choose R106/R107 for 0 dB \noverall in-to-out gain
 Wire Notes Line
 	2500 6550 3400 6550
 Text Notes 2550 6900 0    60   ~ 0
-Note: front-edge M3 mounting holes removed\nas of 2018-01 design revision (to make room for LEDs)
+Note: front-edge M3 mounting holes removed\nas of 2018-01 design revision (to make room for THT LEDs)
 $EndSCHEMATC
