@@ -67,8 +67,8 @@
     (mod_edge_width 0.15)
     (mod_text_size 1 1)
     (mod_text_width 0.15)
-    (pad_size 3 13)
-    (pad_drill 0)
+    (pad_size 2.24 2.24)
+    (pad_drill 1.5)
     (pad_to_mask_clearance 0)
     (aux_axis_origin 0 0)
     (visible_elements 7FFEFFFF)
@@ -7886,7 +7886,7 @@
     )
   )
 
-  (module Connect:SMB_Straight (layer F.Cu) (tedit 593FC78F) (tstamp 58B9DBA0)
+  (module Connect:SMB_Straight (layer F.Cu) (tedit 5A854CE2) (tstamp 58B9DBA0)
     (at 71 67.5)
     (descr "SMB pcb mounting jack")
     (tags "SMB Jack  Striaght")
@@ -7922,7 +7922,7 @@
       (net 1 GND))
     (pad 2 thru_hole circle (at -2.54 -2.54) (size 2.74 2.74) (drill 1.7) (layers *.Cu *.Mask)
       (net 1 GND))
-    (pad 1 thru_hole circle (at 0 0) (size 2.24 2.24) (drill 1.4) (layers *.Cu *.Mask)
+    (pad 1 thru_hole circle (at 0 0) (size 2.24 2.24) (drill 1.5) (layers *.Cu *.Mask)
       (net 7 "Net-(C101-Pad2)"))
     (model Connectors.3dshapes/SMB_Straight.wrl
       (at (xyz 0 0 0))
@@ -7974,7 +7974,7 @@
     )
   )
 
-  (module Connect:SMB_Straight (layer F.Cu) (tedit 593FC79F) (tstamp 58B9DBD3)
+  (module Connect:SMB_Straight (layer F.Cu) (tedit 5A854CE9) (tstamp 58B9DBD3)
     (at 87 67.5)
     (descr "SMB pcb mounting jack")
     (tags "SMB Jack  Striaght")
@@ -8010,7 +8010,7 @@
       (net 1 GND))
     (pad 2 thru_hole circle (at -2.54 -2.54) (size 2.74 2.74) (drill 1.7) (layers *.Cu *.Mask)
       (net 1 GND))
-    (pad 1 thru_hole circle (at 0 0) (size 2.24 2.24) (drill 1.4) (layers *.Cu *.Mask)
+    (pad 1 thru_hole circle (at 0 0) (size 2.24 2.24) (drill 1.5) (layers *.Cu *.Mask)
       (net 11 "Net-(C201-Pad2)"))
     (model Connectors.3dshapes/SMB_Straight.wrl
       (at (xyz 0 0 0))
@@ -8062,7 +8062,7 @@
     )
   )
 
-  (module Connect:SMB_Straight (layer F.Cu) (tedit 593FC7C2) (tstamp 58B9DC06)
+  (module Connect:SMB_Straight (layer F.Cu) (tedit 5A854D2D) (tstamp 58B9DC06)
     (at 103 67.5)
     (descr "SMB pcb mounting jack")
     (tags "SMB Jack  Striaght")
@@ -8098,7 +8098,7 @@
       (net 1 GND))
     (pad 2 thru_hole circle (at -2.54 -2.54) (size 2.74 2.74) (drill 1.7) (layers *.Cu *.Mask)
       (net 1 GND))
-    (pad 1 thru_hole circle (at 0 0) (size 2.24 2.24) (drill 1.4) (layers *.Cu *.Mask)
+    (pad 1 thru_hole circle (at 0 0) (size 2.24 2.24) (drill 1.5) (layers *.Cu *.Mask)
       (net 25 "Net-(C301-Pad2)"))
     (model Connectors.3dshapes/SMB_Straight.wrl
       (at (xyz 0 0 0))
@@ -8150,7 +8150,7 @@
     )
   )
 
-  (module Connect:SMB_Straight (layer F.Cu) (tedit 593FC7D8) (tstamp 58B9DC39)
+  (module Connect:SMB_Straight (layer F.Cu) (tedit 5A854CF2) (tstamp 58B9DC39)
     (at 119 67.5)
     (descr "SMB pcb mounting jack")
     (tags "SMB Jack  Striaght")
@@ -8186,7 +8186,7 @@
       (net 1 GND))
     (pad 2 thru_hole circle (at -2.54 -2.54) (size 2.74 2.74) (drill 1.7) (layers *.Cu *.Mask)
       (net 1 GND))
-    (pad 1 thru_hole circle (at 0 0) (size 2.24 2.24) (drill 1.4) (layers *.Cu *.Mask)
+    (pad 1 thru_hole circle (at 0 0) (size 2.24 2.24) (drill 1.5) (layers *.Cu *.Mask)
       (net 30 "Net-(C401-Pad2)"))
     (model Connectors.3dshapes/SMB_Straight.wrl
       (at (xyz 0 0 0))
@@ -8238,7 +8238,7 @@
     )
   )
 
-  (module Connect:SMB_Straight (layer F.Cu) (tedit 593FC7DD) (tstamp 58B9DC6C)
+  (module Connect:SMB_Straight (layer F.Cu) (tedit 5A854CF8) (tstamp 58B9DC6C)
     (at 135 67.5)
     (descr "SMB pcb mounting jack")
     (tags "SMB Jack  Striaght")
@@ -8274,7 +8274,7 @@
       (net 1 GND))
     (pad 2 thru_hole circle (at -2.54 -2.54) (size 2.74 2.74) (drill 1.7) (layers *.Cu *.Mask)
       (net 1 GND))
-    (pad 1 thru_hole circle (at 0 0) (size 2.24 2.24) (drill 1.4) (layers *.Cu *.Mask)
+    (pad 1 thru_hole circle (at 0 0) (size 2.24 2.24) (drill 1.5) (layers *.Cu *.Mask)
       (net 12 "Net-(C501-Pad2)"))
     (model Connectors.3dshapes/SMB_Straight.wrl
       (at (xyz 0 0 0))
@@ -8326,7 +8326,7 @@
     )
   )
 
-  (module Connect:SMB_Straight (layer F.Cu) (tedit 593FC7E2) (tstamp 58B9DC9F)
+  (module Connect:SMB_Straight (layer F.Cu) (tedit 5A854D02) (tstamp 58B9DC9F)
     (at 151 67.5)
     (descr "SMB pcb mounting jack")
     (tags "SMB Jack  Striaght")
@@ -8362,7 +8362,7 @@
       (net 1 GND))
     (pad 2 thru_hole circle (at -2.54 -2.54) (size 2.74 2.74) (drill 1.7) (layers *.Cu *.Mask)
       (net 1 GND))
-    (pad 1 thru_hole circle (at 0 0) (size 2.24 2.24) (drill 1.4) (layers *.Cu *.Mask)
+    (pad 1 thru_hole circle (at 0 0) (size 2.24 2.24) (drill 1.5) (layers *.Cu *.Mask)
       (net 39 "Net-(C601-Pad2)"))
     (model Connectors.3dshapes/SMB_Straight.wrl
       (at (xyz 0 0 0))
@@ -8414,7 +8414,7 @@
     )
   )
 
-  (module Connect:SMB_Straight (layer F.Cu) (tedit 593FC7E9) (tstamp 58B9DCD2)
+  (module Connect:SMB_Straight (layer F.Cu) (tedit 5A854D09) (tstamp 58B9DCD2)
     (at 167 67.5)
     (descr "SMB pcb mounting jack")
     (tags "SMB Jack  Striaght")
@@ -8450,7 +8450,7 @@
       (net 1 GND))
     (pad 2 thru_hole circle (at -2.54 -2.54) (size 2.74 2.74) (drill 1.7) (layers *.Cu *.Mask)
       (net 1 GND))
-    (pad 1 thru_hole circle (at 0 0) (size 2.24 2.24) (drill 1.4) (layers *.Cu *.Mask)
+    (pad 1 thru_hole circle (at 0 0) (size 2.24 2.24) (drill 1.5) (layers *.Cu *.Mask)
       (net 44 "Net-(C701-Pad2)"))
     (model Connectors.3dshapes/SMB_Straight.wrl
       (at (xyz 0 0 0))
@@ -8502,7 +8502,7 @@
     )
   )
 
-  (module Connect:SMB_Straight (layer F.Cu) (tedit 593FC7EF) (tstamp 58B9DD05)
+  (module Connect:SMB_Straight (layer F.Cu) (tedit 5A854D11) (tstamp 58B9DD05)
     (at 183 67.5)
     (descr "SMB pcb mounting jack")
     (tags "SMB Jack  Striaght")
@@ -8538,7 +8538,7 @@
       (net 1 GND))
     (pad 2 thru_hole circle (at -2.54 -2.54) (size 2.74 2.74) (drill 1.7) (layers *.Cu *.Mask)
       (net 1 GND))
-    (pad 1 thru_hole circle (at 0 0) (size 2.24 2.24) (drill 1.4) (layers *.Cu *.Mask)
+    (pad 1 thru_hole circle (at 0 0) (size 2.24 2.24) (drill 1.5) (layers *.Cu *.Mask)
       (net 13 "Net-(C801-Pad2)"))
     (model Connectors.3dshapes/SMB_Straight.wrl
       (at (xyz 0 0 0))
@@ -8590,7 +8590,7 @@
     )
   )
 
-  (module Connect:SMB_Straight (layer F.Cu) (tedit 593FC7F4) (tstamp 58B9DD38)
+  (module Connect:SMB_Straight (layer F.Cu) (tedit 5A854D19) (tstamp 58B9DD38)
     (at 199 67.5)
     (descr "SMB pcb mounting jack")
     (tags "SMB Jack  Striaght")
@@ -8626,7 +8626,7 @@
       (net 1 GND))
     (pad 2 thru_hole circle (at -2.54 -2.54) (size 2.74 2.74) (drill 1.7) (layers *.Cu *.Mask)
       (net 1 GND))
-    (pad 1 thru_hole circle (at 0 0) (size 2.24 2.24) (drill 1.4) (layers *.Cu *.Mask)
+    (pad 1 thru_hole circle (at 0 0) (size 2.24 2.24) (drill 1.5) (layers *.Cu *.Mask)
       (net 80 "Net-(C1001-Pad2)"))
     (model Connectors.3dshapes/SMB_Straight.wrl
       (at (xyz 0 0 0))
@@ -10487,7 +10487,7 @@
   (gr_text IN (at 65 79) (layer F.SilkS)
     (effects (font (size 1.5 1.5) (thickness 0.3)))
   )
-  (gr_text "Frequency Distribution Amplifier 2017.07 rev2\nLicensed under CERN OHL v.1.2 or later, http://ohwr.org/cernohl\nDesign Anders Wallin 2018-01-09" (at 89.75 112.5) (layer F.SilkS)
+  (gr_text "Frequency Distribution Amplifier 2017.07 rev3\nLicensed under CERN OHL v.1.2 or later, http://ohwr.org/cernohl\nhttps://www.ohwr.org/projects/pda-8ch-fda-8ch\nDesign Anders Wallin 2017-2018" (at 89.75 112.5) (layer F.SilkS)
     (effects (font (size 1.5 1.5) (thickness 0.3)) (justify left))
   )
   (gr_line (start 55 94.5) (end 210 94.5) (angle 90) (layer Dwgs.User) (width 0.2))
