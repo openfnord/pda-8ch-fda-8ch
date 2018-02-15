@@ -4235,7 +4235,7 @@
     )
   )
 
-  (module awallinKiCadFootprints_git:CONNECTOR_SMA_Straight (layer F.Cu) (tedit 586FCDBB) (tstamp 58E391E9)
+  (module awallinKiCadFootprints_git:CONNECTOR_SMA_Straight (layer F.Cu) (tedit 5A854F15) (tstamp 58E391E9)
     (at 133 59.5)
     (descr "SMB pcb mounting jack")
     (tags "SMB Jack  Striaght")
@@ -4266,7 +4266,7 @@
       (net 1 GND))
     (pad 2 thru_hole circle (at -2.54 -2.54) (size 2.74 2.74) (drill 1.7) (layers *.Cu *.Mask F.SilkS)
       (net 1 GND))
-    (pad 1 thru_hole circle (at 0 0) (size 2.24 2.24) (drill 1.2) (layers *.Cu *.Mask F.SilkS)
+    (pad 1 thru_hole circle (at 0 0) (size 2.24 2.24) (drill 1.5) (layers *.Cu *.Mask F.SilkS)
       (net 16 "Net-(J201-Pad1)"))
     (model Connect.3dshapes/SMB_Straight.wrl
       (at (xyz 0 0 0))
