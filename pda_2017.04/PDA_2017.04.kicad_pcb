@@ -3,7 +3,7 @@
   (general
     (links 547)
     (no_connects 0)
-    (area 34.749999 17.357143 277.85 190.250001)
+    (area 79.924999 54.924999 250.075001 125.075001)
     (thickness 1.6)
     (drawings 70)
     (tracks 2828)
@@ -68,8 +68,8 @@
     (mod_edge_width 0.15)
     (mod_text_size 1 1)
     (mod_text_width 0.15)
-    (pad_size 6 6)
-    (pad_drill 3)
+    (pad_size 2.24 2.24)
+    (pad_drill 1.5)
     (pad_to_mask_clearance 0.2)
     (aux_axis_origin 80 125)
     (visible_elements 7FFFFF7F)
@@ -4113,7 +4113,7 @@
     )
   )
 
-  (module awallinKiCadFootprints_git:CONNECTOR_SMA_Straight (layer F.Cu) (tedit 586FCDBB) (tstamp 58E391CC)
+  (module awallinKiCadFootprints_git:CONNECTOR_SMA_Straight (layer F.Cu) (tedit 5A854EBB) (tstamp 58E391CC)
     (at 101 59.5)
     (descr "SMB pcb mounting jack")
     (tags "SMB Jack  Striaght")
@@ -4144,7 +4144,7 @@
       (net 1 GND))
     (pad 2 thru_hole circle (at -2.54 -2.54) (size 2.74 2.74) (drill 1.7) (layers *.Cu *.Mask F.SilkS)
       (net 1 GND))
-    (pad 1 thru_hole circle (at 0 0) (size 2.24 2.24) (drill 1.2) (layers *.Cu *.Mask F.SilkS)
+    (pad 1 thru_hole circle (at 0 0) (size 2.24 2.24) (drill 1.5) (layers *.Cu *.Mask F.SilkS)
       (net 15 "Net-(J101-Pad1)"))
     (model Connect.3dshapes/SMB_Straight.wrl
       (at (xyz 0 0 0))
@@ -4318,7 +4318,7 @@
     )
   )
 
-  (module awallinKiCadFootprints_git:CONNECTOR_SMA_Straight (layer F.Cu) (tedit 586FCDBB) (tstamp 58E391FA)
+  (module awallinKiCadFootprints_git:CONNECTOR_SMA_Straight (layer F.Cu) (tedit 5A854EC9) (tstamp 58E391FA)
     (at 117 59.5)
     (descr "SMB pcb mounting jack")
     (tags "SMB Jack  Striaght")
@@ -4349,7 +4349,7 @@
       (net 1 GND))
     (pad 2 thru_hole circle (at -2.54 -2.54) (size 2.74 2.74) (drill 1.7) (layers *.Cu *.Mask F.SilkS)
       (net 1 GND))
-    (pad 1 thru_hole circle (at 0 0) (size 2.24 2.24) (drill 1.2) (layers *.Cu *.Mask F.SilkS)
+    (pad 1 thru_hole circle (at 0 0) (size 2.24 2.24) (drill 1.5) (layers *.Cu *.Mask F.SilkS)
       (net 17 "Net-(J203-Pad1)"))
     (model Connect.3dshapes/SMB_Straight.wrl
       (at (xyz 0 0 0))
@@ -4440,7 +4440,7 @@
     )
   )
 
-  (module awallinKiCadFootprints_git:CONNECTOR_SMA_Straight (layer F.Cu) (tedit 586FCDBB) (tstamp 58E39211)
+  (module awallinKiCadFootprints_git:CONNECTOR_SMA_Straight (layer F.Cu) (tedit 5A854ECE) (tstamp 58E39211)
     (at 149 59.5)
     (descr "SMB pcb mounting jack")
     (tags "SMB Jack  Striaght")
@@ -4471,7 +4471,7 @@
       (net 1 GND))
     (pad 2 thru_hole circle (at -2.54 -2.54) (size 2.74 2.74) (drill 1.7) (layers *.Cu *.Mask F.SilkS)
       (net 1 GND))
-    (pad 1 thru_hole circle (at 0 0) (size 2.24 2.24) (drill 1.2) (layers *.Cu *.Mask F.SilkS)
+    (pad 1 thru_hole circle (at 0 0) (size 2.24 2.24) (drill 1.5) (layers *.Cu *.Mask F.SilkS)
       (net 18 "Net-(J401-Pad1)"))
     (model Connect.3dshapes/SMB_Straight.wrl
       (at (xyz 0 0 0))
@@ -4523,7 +4523,7 @@
     )
   )
 
-  (module awallinKiCadFootprints_git:CONNECTOR_SMA_Straight (layer F.Cu) (tedit 586FCDBB) (tstamp 58E39222)
+  (module awallinKiCadFootprints_git:CONNECTOR_SMA_Straight (layer F.Cu) (tedit 5A854ED4) (tstamp 58E39222)
     (at 165 59.5)
     (descr "SMB pcb mounting jack")
     (tags "SMB Jack  Striaght")
@@ -4554,7 +4554,7 @@
       (net 1 GND))
     (pad 2 thru_hole circle (at -2.54 -2.54) (size 2.74 2.74) (drill 1.7) (layers *.Cu *.Mask F.SilkS)
       (net 1 GND))
-    (pad 1 thru_hole circle (at 0 0) (size 2.24 2.24) (drill 1.2) (layers *.Cu *.Mask F.SilkS)
+    (pad 1 thru_hole circle (at 0 0) (size 2.24 2.24) (drill 1.5) (layers *.Cu *.Mask F.SilkS)
       (net 19 "Net-(J403-Pad1)"))
     (model Connect.3dshapes/SMB_Straight.wrl
       (at (xyz 0 0 0))
@@ -4606,7 +4606,7 @@
     )
   )
 
-  (module awallinKiCadFootprints_git:CONNECTOR_SMA_Straight (layer F.Cu) (tedit 586FCDBB) (tstamp 58E39233)
+  (module awallinKiCadFootprints_git:CONNECTOR_SMA_Straight (layer F.Cu) (tedit 5A854EDE) (tstamp 58E39233)
     (at 197 59.5)
     (descr "SMB pcb mounting jack")
     (tags "SMB Jack  Striaght")
@@ -4637,7 +4637,7 @@
       (net 1 GND))
     (pad 2 thru_hole circle (at -2.54 -2.54) (size 2.74 2.74) (drill 1.7) (layers *.Cu *.Mask F.SilkS)
       (net 1 GND))
-    (pad 1 thru_hole circle (at 0 0) (size 2.24 2.24) (drill 1.2) (layers *.Cu *.Mask F.SilkS)
+    (pad 1 thru_hole circle (at 0 0) (size 2.24 2.24) (drill 1.5) (layers *.Cu *.Mask F.SilkS)
       (net 20 "Net-(J501-Pad1)"))
     (model Connect.3dshapes/SMB_Straight.wrl
       (at (xyz 0 0 0))
@@ -4689,7 +4689,7 @@
     )
   )
 
-  (module awallinKiCadFootprints_git:CONNECTOR_SMA_Straight (layer F.Cu) (tedit 586FCDBB) (tstamp 58E39244)
+  (module awallinKiCadFootprints_git:CONNECTOR_SMA_Straight (layer F.Cu) (tedit 5A854ED9) (tstamp 58E39244)
     (at 181 59.5)
     (descr "SMB pcb mounting jack")
     (tags "SMB Jack  Striaght")
@@ -4720,7 +4720,7 @@
       (net 1 GND))
     (pad 2 thru_hole circle (at -2.54 -2.54) (size 2.74 2.74) (drill 1.7) (layers *.Cu *.Mask F.SilkS)
       (net 1 GND))
-    (pad 1 thru_hole circle (at 0 0) (size 2.24 2.24) (drill 1.2) (layers *.Cu *.Mask F.SilkS)
+    (pad 1 thru_hole circle (at 0 0) (size 2.24 2.24) (drill 1.5) (layers *.Cu *.Mask F.SilkS)
       (net 21 "Net-(J503-Pad1)"))
     (model Connect.3dshapes/SMB_Straight.wrl
       (at (xyz 0 0 0))
@@ -4772,7 +4772,7 @@
     )
   )
 
-  (module awallinKiCadFootprints_git:CONNECTOR_SMA_Straight (layer F.Cu) (tedit 586FCDBB) (tstamp 58E39255)
+  (module awallinKiCadFootprints_git:CONNECTOR_SMA_Straight (layer F.Cu) (tedit 5A854EE8) (tstamp 58E39255)
     (at 229 59.5)
     (descr "SMB pcb mounting jack")
     (tags "SMB Jack  Striaght")
@@ -4803,7 +4803,7 @@
       (net 1 GND))
     (pad 2 thru_hole circle (at -2.54 -2.54) (size 2.74 2.74) (drill 1.7) (layers *.Cu *.Mask F.SilkS)
       (net 1 GND))
-    (pad 1 thru_hole circle (at 0 0) (size 2.24 2.24) (drill 1.2) (layers *.Cu *.Mask F.SilkS)
+    (pad 1 thru_hole circle (at 0 0) (size 2.24 2.24) (drill 1.5) (layers *.Cu *.Mask F.SilkS)
       (net 22 "Net-(J601-Pad1)"))
     (model Connect.3dshapes/SMB_Straight.wrl
       (at (xyz 0 0 0))
@@ -4855,7 +4855,7 @@
     )
   )
 
-  (module awallinKiCadFootprints_git:CONNECTOR_SMA_Straight (layer F.Cu) (tedit 586FCDBB) (tstamp 58E39266)
+  (module awallinKiCadFootprints_git:CONNECTOR_SMA_Straight (layer F.Cu) (tedit 5A854EE3) (tstamp 58E39266)
     (at 213 59.5)
     (descr "SMB pcb mounting jack")
     (tags "SMB Jack  Striaght")
@@ -4886,7 +4886,7 @@
       (net 1 GND))
     (pad 2 thru_hole circle (at -2.54 -2.54) (size 2.74 2.74) (drill 1.7) (layers *.Cu *.Mask F.SilkS)
       (net 1 GND))
-    (pad 1 thru_hole circle (at 0 0) (size 2.24 2.24) (drill 1.2) (layers *.Cu *.Mask F.SilkS)
+    (pad 1 thru_hole circle (at 0 0) (size 2.24 2.24) (drill 1.5) (layers *.Cu *.Mask F.SilkS)
       (net 23 "Net-(J603-Pad1)"))
     (model Connect.3dshapes/SMB_Straight.wrl
       (at (xyz 0 0 0))
@@ -7743,7 +7743,7 @@
     (arrow2b (pts (xy 165 39) (xy 163.873496 39.586421)))
   )
   (gr_line (start 165 188) (end 166 188) (angle 90) (layer Dwgs.User) (width 0.2))
-  (gr_text "Pulse Distribution Amplifier 2017.07 rev2\nLicensed under CERN OHL v.1.2 or later\nhttp://ohwr.org/cernohl\nDesign Anders Wallin 2018-01-09" (at 178.75 117.5) (layer F.SilkS)
+  (gr_text "Pulse Distribution Amplifier 2017.07 rev3\nLicensed under CERN OHL v.1.2 or later\nhttp://ohwr.org/cernohl\nhttps://www.ohwr.org/projects/pda-8ch-fda-8ch\nDesign Anders Wallin 2017-2018" (at 178.75 117.5) (layer F.SilkS)
     (effects (font (size 1.5 1.5) (thickness 0.3)) (justify left))
   )
   (gr_text "8x OUTPUT" (at 165 22) (layer Dwgs.User)
