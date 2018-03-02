@@ -78,7 +78,7 @@ AR Path="/56587A93/5654CEA7" Ref="R706"  Part="1"
 AR Path="/56587AB2/5654CEA7" Ref="R806"  Part="1" 
 AR Path="/57DA795D/5654CEA7" Ref="R1006"  Part="1" 
 F 0 "R206" V 6230 3300 50  0000 C CNN
-F 1 "51R" V 6150 3300 50  0000 C CNN
+F 1 "49R9" V 6150 3300 50  0000 C CNN
 F 2 "Resistors_SMD:R_0805" V 6080 3300 30  0001 C CNN
 F 3 "" H 6150 3300 30  0000 C CNN
 	1    6150 3300
@@ -638,7 +638,7 @@ AR Path="/56587A93/58B925F2" Ref="R709"  Part="1"
 AR Path="/56587AB2/58B925F2" Ref="R809"  Part="1" 
 AR Path="/57DA795D/58B925F2" Ref="R1009"  Part="1" 
 F 0 "R209" V 6880 3300 50  0000 C CNN
-F 1 "DNI" V 6800 3300 50  0000 C CNN
+F 1 "0R" V 6800 3300 50  0000 C CNN
 F 2 "Resistors_SMD:R_0805" V 6730 3300 30  0001 C CNN
 F 3 "" H 6800 3300 30  0000 C CNN
 	1    6800 3300
@@ -765,8 +765,8 @@ Wire Notes Line
 	11150 6400 6950 6400
 Wire Notes Line
 	6950 6400 6950 5450
-Text Notes 6600 3100 0    60   ~ 0
-R209 is 100nF cap\nfor AC-coupled Output
+Text Notes 6350 3150 0    60   ~ 0
+R209: use 100nF cap\nfor AC-coupled Output
 Text Notes 2350 4650 0    60   ~ 0
 C206 is used to limit gain-peaking \nand BW variations among the 8 outputs.\n\nRC-filter with R201\nC206 = 5 pF limits BW to ca 30 MHz 
 $EndSCHEMATC
