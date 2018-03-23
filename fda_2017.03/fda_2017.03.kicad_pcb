@@ -5,7 +5,7 @@
     (no_connects 0)
     (area 14.749999 21.525 277.357142 195.250001)
     (thickness 1.6)
-    (drawings 83)
+    (drawings 84)
     (tracks 903)
     (zones 0)
     (modules 417)
@@ -7844,7 +7844,7 @@
   )
 
   (module awallinKiCadFootprints:BNC_2PIN (layer F.Cu) (tedit 58B9CB3B) (tstamp 58B9DB86)
-    (at 71 70.5)
+    (at 71 69.7)
     (descr BNC_2PIN)
     (tags "BNC Socket TYCO AMP")
     (path /58B912B1)
@@ -7932,7 +7932,7 @@
   )
 
   (module awallinKiCadFootprints:BNC_2PIN (layer F.Cu) (tedit 58B9CB3B) (tstamp 58B9DBB9)
-    (at 87 70.5)
+    (at 87 69.7)
     (descr BNC_2PIN)
     (tags "BNC Socket TYCO AMP")
     (path /5654C338/58B9276A)
@@ -8020,7 +8020,7 @@
   )
 
   (module awallinKiCadFootprints:BNC_2PIN (layer F.Cu) (tedit 58B9CB3B) (tstamp 58B9DBEC)
-    (at 103 70.5)
+    (at 103 69.7)
     (descr BNC_2PIN)
     (tags "BNC Socket TYCO AMP")
     (path /5654D6F1/58B9276A)
@@ -8108,7 +8108,7 @@
   )
 
   (module awallinKiCadFootprints:BNC_2PIN (layer F.Cu) (tedit 58B9CB3B) (tstamp 58B9DC1F)
-    (at 119 70.5)
+    (at 119 69.7)
     (descr BNC_2PIN)
     (tags "BNC Socket TYCO AMP")
     (path /565879F0/58B9276A)
@@ -8196,7 +8196,7 @@
   )
 
   (module awallinKiCadFootprints:BNC_2PIN (layer F.Cu) (tedit 58B9CB3B) (tstamp 58B9DC52)
-    (at 135 70.5)
+    (at 135 69.7)
     (descr BNC_2PIN)
     (tags "BNC Socket TYCO AMP")
     (path /56587A55/58B9276A)
@@ -8284,7 +8284,7 @@
   )
 
   (module awallinKiCadFootprints:BNC_2PIN (layer F.Cu) (tedit 58B9CB3B) (tstamp 58B9DC85)
-    (at 151 70.5)
+    (at 151 69.7)
     (descr BNC_2PIN)
     (tags "BNC Socket TYCO AMP")
     (path /56587A74/58B9276A)
@@ -8372,7 +8372,7 @@
   )
 
   (module awallinKiCadFootprints:BNC_2PIN (layer F.Cu) (tedit 58B9CB3B) (tstamp 58B9DCB8)
-    (at 167 70.5)
+    (at 167 69.7)
     (descr BNC_2PIN)
     (tags "BNC Socket TYCO AMP")
     (path /56587A93/58B9276A)
@@ -8460,7 +8460,7 @@
   )
 
   (module awallinKiCadFootprints:BNC_2PIN (layer F.Cu) (tedit 58B9CB3B) (tstamp 58B9DCEB)
-    (at 183 70.5)
+    (at 183 69.7)
     (descr BNC_2PIN)
     (tags "BNC Socket TYCO AMP")
     (path /56587AB2/58B9276A)
@@ -8548,7 +8548,7 @@
   )
 
   (module awallinKiCadFootprints:BNC_2PIN (layer F.Cu) (tedit 58B9CB3B) (tstamp 58B9DD1E)
-    (at 199 70.5)
+    (at 199 69.7)
     (descr BNC_2PIN)
     (tags "BNC Socket TYCO AMP")
     (path /57DA795D/58B9276A)
@@ -10098,6 +10098,9 @@
     )
   )
 
+  (gr_text "2018-03-23: move BNC connectors towards front edge" (at 178 169) (layer Dwgs.User)
+    (effects (font (size 1.5 1.5) (thickness 0.3)) (justify left))
+  )
   (dimension 16 (width 0.3) (layer Dwgs.User)
     (gr_text "16,000 mm" (at 207 54.65) (layer Dwgs.User)
       (effects (font (size 1.5 1.5) (thickness 0.3)))
@@ -10487,7 +10490,7 @@
   (gr_text IN (at 65 79) (layer F.SilkS)
     (effects (font (size 1.5 1.5) (thickness 0.3)))
   )
-  (gr_text "Frequency Distribution Amplifier 2017.07 rev3\nLicensed under CERN OHL v.1.2 or later, http://ohwr.org/cernohl\nhttps://www.ohwr.org/projects/pda-8ch-fda-8ch\nDesign Anders Wallin 2017-2018" (at 89.75 112.5) (layer F.SilkS)
+  (gr_text "Frequency Distribution Amplifier 2018.03\nLicensed under CERN OHL v.1.2 or later, http://ohwr.org/cernohl\nhttps://www.ohwr.org/projects/pda-8ch-fda-8ch\nDesign Anders Wallin 2017-2018" (at 89.75 112.5) (layer F.SilkS)
     (effects (font (size 1.5 1.5) (thickness 0.3)) (justify left))
   )
   (gr_line (start 55 94.5) (end 210 94.5) (angle 90) (layer Dwgs.User) (width 0.2))
