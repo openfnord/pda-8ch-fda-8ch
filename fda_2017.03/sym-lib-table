@@ -1,0 +1,3 @@
+(sym_lib_table
+  (lib (name fda_2017.03-rescue)(type Legacy)(uri ${KIPRJMOD}/fda_2017.03-rescue.lib)(options "")(descr ""))
+)

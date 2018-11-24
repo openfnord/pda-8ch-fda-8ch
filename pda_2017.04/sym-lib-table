@@ -1,0 +1,3 @@
+(sym_lib_table
+  (lib (name PDA_2017.04-rescue)(type Legacy)(uri ${KIPRJMOD}/PDA_2017.04-rescue.lib)(options "")(descr ""))
+)

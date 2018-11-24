@@ -1,40 +1,10 @@
-EESchema Schematic File Version 2
-LIBS:power
-LIBS:device
-LIBS:transistors
-LIBS:conn
-LIBS:linear
-LIBS:regul
-LIBS:74xx
-LIBS:cmos4000
-LIBS:adc-dac
-LIBS:memory
-LIBS:xilinx
-LIBS:microcontrollers
-LIBS:dsp
-LIBS:microchip
-LIBS:analog_switches
-LIBS:motorola
-LIBS:texas
-LIBS:intel
-LIBS:audio
-LIBS:interface
-LIBS:digital-audio
-LIBS:philips
-LIBS:display
-LIBS:cypress
-LIBS:siliconi
-LIBS:opto
-LIBS:atmel
-LIBS:contrib
-LIBS:valves
-LIBS:aw
+EESchema Schematic File Version 4
 LIBS:PDA_2017.04-cache
-EELAYER 25 0
+EELAYER 26 0
 EELAYER END
 $Descr A4 11693 8268
 encoding utf-8
-Sheet 6 6
+Sheet 2 6
 Title "Anders' Pulse Distribution Amplifier, 2017.04"
 Date ""
 Rev "2017.04"
@@ -49,7 +19,7 @@ InputA
 Text HLabel 3350 3200 0    60   Input ~ 0
 InputB
 $Comp
-L IDT5PB1108 U201
+L awallin:IDT5PB1108 U201
 U 1 1 58E38E16
 P 5700 1200
 AR Path="/5654C338/58E38E16" Ref="U201"  Part="1" 
@@ -64,7 +34,7 @@ F 3 "" H 5700 1200 60  0001 C CNN
 	1    0    0    -1  
 $EndComp
 $Comp
-L IDT5PB1108 U202
+L awallin:IDT5PB1108 U202
 U 1 1 58E38E77
 P 5700 3100
 AR Path="/5654C338/58E38E77" Ref="U202"  Part="1" 
@@ -79,7 +49,7 @@ F 3 "" H 5700 3100 60  0001 C CNN
 	1    0    0    -1  
 $EndComp
 $Comp
-L Conn_Coaxial J202
+L PDA_2017.04-rescue:Conn_Coaxial J202
 U 1 1 58E38EBE
 P 7050 3850
 AR Path="/5654C338/58E38EBE" Ref="J202"  Part="1" 
@@ -95,7 +65,7 @@ F 3 "" H 7050 3850 50  0001 C CNN
 	1    0    0    -1  
 $EndComp
 $Comp
-L Conn_Coaxial J201
+L PDA_2017.04-rescue:Conn_Coaxial J201
 U 1 1 58E38F25
 P 7050 3200
 AR Path="/5654C338/58E38F25" Ref="J201"  Part="1" 
@@ -111,7 +81,7 @@ F 3 "" H 7050 3200 50  0001 C CNN
 	1    0    0    -1  
 $EndComp
 $Comp
-L Conn_Coaxial J203
+L PDA_2017.04-rescue:Conn_Coaxial J203
 U 1 1 58E38FA4
 P 7150 1300
 AR Path="/5654C338/58E38FA4" Ref="J203"  Part="1" 
@@ -127,7 +97,7 @@ F 3 "" H 7150 1300 50  0001 C CNN
 	1    0    0    -1  
 $EndComp
 $Comp
-L Conn_Coaxial J204
+L PDA_2017.04-rescue:Conn_Coaxial J204
 U 1 1 58E38FF1
 P 7150 1950
 AR Path="/5654C338/58E38FF1" Ref="J204"  Part="1" 
@@ -145,7 +115,7 @@ $EndComp
 Wire Wire Line
 	6200 3350 6350 3350
 Wire Wire Line
-	6350 3200 6350 4250
+	6350 3200 6350 3350
 Wire Wire Line
 	6350 3500 6200 3500
 Connection ~ 6350 3350
@@ -162,7 +132,7 @@ Wire Wire Line
 	6700 3200 6700 3850
 Connection ~ 6700 3200
 $Comp
-L GND #PWR022
+L power:GND #PWR022
 U 1 1 58E391DB
 P 5050 4450
 AR Path="/5654C338/58E391DB" Ref="#PWR022"  Part="1" 
@@ -179,7 +149,7 @@ $EndComp
 Wire Wire Line
 	5200 4350 5050 4350
 Wire Wire Line
-	5050 4150 5050 4450
+	5050 4150 5050 4250
 Wire Wire Line
 	5200 4250 5050 4250
 Connection ~ 5050 4350
@@ -187,7 +157,7 @@ Wire Wire Line
 	5200 4150 5050 4150
 Connection ~ 5050 4250
 $Comp
-L GND #PWR078
+L power:GND #PWR078
 U 1 1 58E39300
 P 5000 2500
 AR Path="/5664A647/58E39300" Ref="#PWR078"  Part="1" 
@@ -204,7 +174,7 @@ $EndComp
 Wire Wire Line
 	5200 2450 5000 2450
 Wire Wire Line
-	5000 2250 5000 2500
+	5000 2250 5000 2350
 Wire Wire Line
 	5200 2350 5000 2350
 Connection ~ 5000 2450
@@ -212,7 +182,7 @@ Wire Wire Line
 	5200 2250 5000 2250
 Connection ~ 5000 2350
 $Comp
-L GND #PWR024
+L power:GND #PWR024
 U 1 1 58E39526
 P 7050 3450
 AR Path="/5654C338/58E39526" Ref="#PWR024"  Part="1" 
@@ -229,7 +199,7 @@ $EndComp
 Wire Wire Line
 	6700 3850 6900 3850
 $Comp
-L GND #PWR080
+L power:GND #PWR080
 U 1 1 58E3963F
 P 7050 4100
 AR Path="/5664A647/58E3963F" Ref="#PWR080"  Part="1" 
@@ -248,7 +218,7 @@ Wire Wire Line
 Wire Wire Line
 	7050 3450 7050 3400
 $Comp
-L GND #PWR026
+L power:GND #PWR026
 U 1 1 58E3972F
 P 7150 1550
 AR Path="/5654C338/58E3972F" Ref="#PWR026"  Part="1" 
@@ -263,7 +233,7 @@ F 3 "" H 7150 1550 50  0001 C CNN
 	1    0    0    -1  
 $EndComp
 $Comp
-L GND #PWR082
+L power:GND #PWR082
 U 1 1 58E3976A
 P 7150 2200
 AR Path="/5664A647/58E3976A" Ref="#PWR082"  Part="1" 
@@ -284,7 +254,7 @@ Wire Wire Line
 Wire Wire Line
 	6200 1450 6350 1450
 Wire Wire Line
-	6350 1300 6350 2350
+	6350 1300 6350 1450
 Wire Wire Line
 	6350 1600 6200 1600
 Connection ~ 6350 1450
@@ -303,9 +273,9 @@ Wire Wire Line
 	6800 1950 6800 1300
 Connection ~ 6800 1300
 Wire Wire Line
-	3350 1300 5200 1300
+	3350 1300 3600 1300
 Wire Wire Line
-	3350 3200 5200 3200
+	3350 3200 3600 3200
 Text GLabel 5000 3350 0    60   Input ~ 0
 +3V3
 Wire Wire Line
@@ -319,13 +289,14 @@ Text GLabel 4350 3650 0    60   Input ~ 0
 Text GLabel 4350 3750 0    60   Input ~ 0
 +3V3
 $Comp
-L C C202
+L PDA_2017.04-rescue:C C202
 U 1 1 58E419B5
 P 4550 3750
 AR Path="/5654C338/58E419B5" Ref="C202"  Part="1" 
 AR Path="/5664A4CF/58E419B5" Ref="C405"  Part="1" 
 AR Path="/5664A642/58E419B5" Ref="C502"  Part="1" 
 AR Path="/5664A647/58E419B5" Ref="C602"  Part="1" 
+AR Path="/58E419B5" Ref="C202"  Part="1" 
 F 0 "C202" H 4575 3850 50  0000 L CNN
 F 1 "100n" H 4575 3650 50  0000 L CNN
 F 2 "Capacitors_SMD:C_0805" H 4588 3600 50  0001 C CNN
@@ -334,13 +305,14 @@ F 3 "" H 4550 3750 50  0001 C CNN
 	1    0    0    -1  
 $EndComp
 $Comp
-L C C204
+L PDA_2017.04-rescue:C C204
 U 1 1 58E419F7
 P 4750 3850
 AR Path="/5654C338/58E419F7" Ref="C204"  Part="1" 
 AR Path="/5664A4CF/58E419F7" Ref="C407"  Part="1" 
 AR Path="/5664A642/58E419F7" Ref="C504"  Part="1" 
 AR Path="/5664A647/58E419F7" Ref="C604"  Part="1" 
+AR Path="/58E419F7" Ref="C204"  Part="1" 
 F 0 "C204" H 4775 3950 50  0000 L CNN
 F 1 "100n" H 4775 3750 50  0000 L CNN
 F 2 "Capacitors_SMD:C_0805" H 4788 3700 50  0001 C CNN
@@ -349,13 +321,14 @@ F 3 "" H 4750 3850 50  0001 C CNN
 	1    0    0    -1  
 $EndComp
 $Comp
-L C C206
+L PDA_2017.04-rescue:C C206
 U 1 1 58E41A2F
 P 4900 3950
 AR Path="/5654C338/58E41A2F" Ref="C206"  Part="1" 
 AR Path="/5664A4CF/58E41A2F" Ref="C409"  Part="1" 
 AR Path="/5664A642/58E41A2F" Ref="C506"  Part="1" 
 AR Path="/5664A647/58E41A2F" Ref="C606"  Part="1" 
+AR Path="/58E41A2F" Ref="C206"  Part="1" 
 F 0 "C206" H 4925 4050 50  0000 L CNN
 F 1 "100n" H 4925 3850 50  0000 L CNN
 F 2 "Capacitors_SMD:C_0805" H 4938 3800 50  0001 C CNN
@@ -364,14 +337,14 @@ F 3 "" H 4900 3950 50  0001 C CNN
 	1    0    0    -1  
 $EndComp
 Wire Wire Line
-	5200 3750 4350 3750
+	5200 3750 4900 3750
 Wire Wire Line
 	4900 3800 4900 3750
 Connection ~ 4900 3750
 Wire Wire Line
-	5200 3650 4350 3650
+	5200 3650 4750 3650
 Wire Wire Line
-	5200 3550 4350 3550
+	5200 3550 4550 3550
 Wire Wire Line
 	4550 3600 4550 3550
 Connection ~ 4550 3550
@@ -379,7 +352,7 @@ Wire Wire Line
 	4750 3700 4750 3650
 Connection ~ 4750 3650
 $Comp
-L GND #PWR028
+L power:GND #PWR028
 U 1 1 58E41C19
 P 4900 4200
 AR Path="/5654C338/58E41C19" Ref="#PWR028"  Part="1" 
@@ -396,7 +369,7 @@ $EndComp
 Wire Wire Line
 	4900 4200 4900 4100
 $Comp
-L GND #PWR029
+L power:GND #PWR029
 U 1 1 58E41C8D
 P 4750 4100
 AR Path="/5654C338/58E41C8D" Ref="#PWR029"  Part="1" 
@@ -413,7 +386,7 @@ $EndComp
 Wire Wire Line
 	4750 4100 4750 4000
 $Comp
-L GND #PWR030
+L power:GND #PWR030
 U 1 1 58E41D02
 P 4550 4000
 AR Path="/5654C338/58E41D02" Ref="#PWR030"  Part="1" 
@@ -438,13 +411,14 @@ Text GLabel 4350 1750 0    60   Input ~ 0
 Text GLabel 4350 1850 0    60   Input ~ 0
 +3V3
 $Comp
-L C C201
+L PDA_2017.04-rescue:C C201
 U 1 1 58E41FC5
 P 4550 1850
 AR Path="/5654C338/58E41FC5" Ref="C201"  Part="1" 
 AR Path="/5664A4CF/58E41FC5" Ref="C402"  Part="1" 
 AR Path="/5664A642/58E41FC5" Ref="C501"  Part="1" 
 AR Path="/5664A647/58E41FC5" Ref="C601"  Part="1" 
+AR Path="/58E41FC5" Ref="C201"  Part="1" 
 F 0 "C201" H 4575 1950 50  0000 L CNN
 F 1 "100n" H 4575 1750 50  0000 L CNN
 F 2 "Capacitors_SMD:C_0805" H 4588 1700 50  0001 C CNN
@@ -453,13 +427,14 @@ F 3 "" H 4550 1850 50  0001 C CNN
 	1    0    0    -1  
 $EndComp
 $Comp
-L C C203
+L PDA_2017.04-rescue:C C203
 U 1 1 58E41FCB
 P 4750 1950
 AR Path="/5654C338/58E41FCB" Ref="C203"  Part="1" 
 AR Path="/5664A4CF/58E41FCB" Ref="C406"  Part="1" 
 AR Path="/5664A642/58E41FCB" Ref="C503"  Part="1" 
 AR Path="/5664A647/58E41FCB" Ref="C603"  Part="1" 
+AR Path="/58E41FCB" Ref="C203"  Part="1" 
 F 0 "C203" H 4775 2050 50  0000 L CNN
 F 1 "100n" H 4775 1850 50  0000 L CNN
 F 2 "Capacitors_SMD:C_0805" H 4788 1800 50  0001 C CNN
@@ -468,13 +443,14 @@ F 3 "" H 4750 1950 50  0001 C CNN
 	1    0    0    -1  
 $EndComp
 $Comp
-L C C205
+L PDA_2017.04-rescue:C C205
 U 1 1 58E41FD1
 P 4900 2050
 AR Path="/5654C338/58E41FD1" Ref="C205"  Part="1" 
 AR Path="/5664A4CF/58E41FD1" Ref="C408"  Part="1" 
 AR Path="/5664A642/58E41FD1" Ref="C505"  Part="1" 
 AR Path="/5664A647/58E41FD1" Ref="C605"  Part="1" 
+AR Path="/58E41FD1" Ref="C205"  Part="1" 
 F 0 "C205" H 4925 2150 50  0000 L CNN
 F 1 "100n" H 4925 1950 50  0000 L CNN
 F 2 "Capacitors_SMD:C_0805" H 4938 1900 50  0001 C CNN
@@ -483,14 +459,14 @@ F 3 "" H 4900 2050 50  0001 C CNN
 	1    0    0    -1  
 $EndComp
 Wire Wire Line
-	5200 1850 4350 1850
+	5200 1850 4900 1850
 Wire Wire Line
 	4900 1900 4900 1850
 Connection ~ 4900 1850
 Wire Wire Line
-	5200 1750 4350 1750
+	5200 1750 4750 1750
 Wire Wire Line
-	5200 1650 4350 1650
+	5200 1650 4550 1650
 Wire Wire Line
 	4550 1700 4550 1650
 Connection ~ 4550 1650
@@ -498,7 +474,7 @@ Wire Wire Line
 	4750 1800 4750 1750
 Connection ~ 4750 1750
 $Comp
-L GND #PWR031
+L power:GND #PWR031
 U 1 1 58E41FE0
 P 4900 2300
 AR Path="/5654C338/58E41FE0" Ref="#PWR031"  Part="1" 
@@ -515,7 +491,7 @@ $EndComp
 Wire Wire Line
 	4900 2300 4900 2200
 $Comp
-L GND #PWR032
+L power:GND #PWR032
 U 1 1 58E41FE7
 P 4750 2200
 AR Path="/5654C338/58E41FE7" Ref="#PWR032"  Part="1" 
@@ -532,7 +508,7 @@ $EndComp
 Wire Wire Line
 	4750 2200 4750 2100
 $Comp
-L GND #PWR033
+L power:GND #PWR033
 U 1 1 58E41FEE
 P 4550 2100
 AR Path="/5654C338/58E41FEE" Ref="#PWR033"  Part="1" 
@@ -549,11 +525,11 @@ $EndComp
 Wire Wire Line
 	4550 2100 4550 2000
 Wire Wire Line
-	6350 1300 7000 1300
+	6350 1300 6800 1300
 Wire Wire Line
-	6350 3200 6900 3200
+	6350 3200 6700 3200
 $Comp
-L R R601
+L PDA_2017.04-rescue:R R601
 U 1 1 59677720
 P 6450 2400
 AR Path="/5664A647/59677720" Ref="R601"  Part="1" 
@@ -568,7 +544,7 @@ F 3 "" H 6450 2400 50  0001 C CNN
 	1    0    0    -1  
 $EndComp
 $Comp
-L R R603
+L PDA_2017.04-rescue:R R603
 U 1 1 596777C3
 P 6600 2400
 AR Path="/5664A647/596777C3" Ref="R603"  Part="1" 
@@ -583,7 +559,7 @@ F 3 "" H 6600 2400 50  0001 C CNN
 	1    0    0    -1  
 $EndComp
 $Comp
-L R R605
+L PDA_2017.04-rescue:R R605
 U 1 1 59677803
 P 6750 2400
 AR Path="/5664A647/59677803" Ref="R605"  Part="1" 
@@ -598,7 +574,7 @@ F 3 "" H 6750 2400 50  0001 C CNN
 	1    0    0    -1  
 $EndComp
 $Comp
-L GND #PWR089
+L power:GND #PWR089
 U 1 1 59677842
 P 6450 2700
 AR Path="/5664A647/59677842" Ref="#PWR089"  Part="1" 
@@ -613,11 +589,11 @@ F 3 "" H 6450 2700 50  0001 C CNN
 	1    0    0    -1  
 $EndComp
 Wire Wire Line
-	6450 2550 6450 2700
+	6450 2550 6450 2650
 Wire Wire Line
 	6600 2550 6600 2650
 Wire Wire Line
-	6450 2650 6750 2650
+	6450 2650 6600 2650
 Connection ~ 6450 2650
 Wire Wire Line
 	6750 2650 6750 2550
@@ -639,7 +615,7 @@ Wire Wire Line
 Wire Wire Line
 	6250 1300 6200 1300
 $Comp
-L R R202
+L PDA_2017.04-rescue:R R202
 U 1 1 59677D5A
 P 6450 4400
 AR Path="/5654C338/59677D5A" Ref="R202"  Part="1" 
@@ -654,7 +630,7 @@ F 3 "" H 6450 4400 50  0001 C CNN
 	1    0    0    -1  
 $EndComp
 $Comp
-L R R204
+L PDA_2017.04-rescue:R R204
 U 1 1 59677DBA
 P 6600 4400
 AR Path="/5654C338/59677DBA" Ref="R204"  Part="1" 
@@ -669,7 +645,7 @@ F 3 "" H 6600 4400 50  0001 C CNN
 	1    0    0    -1  
 $EndComp
 $Comp
-L R R206
+L PDA_2017.04-rescue:R R206
 U 1 1 59677E15
 P 6750 4400
 AR Path="/5654C338/59677E15" Ref="R206"  Part="1" 
@@ -684,7 +660,7 @@ F 3 "" H 6750 4400 50  0001 C CNN
 	1    0    0    -1  
 $EndComp
 $Comp
-L GND #PWR035
+L power:GND #PWR035
 U 1 1 59677E6D
 P 6450 4700
 AR Path="/5654C338/59677E6D" Ref="#PWR035"  Part="1" 
@@ -699,11 +675,11 @@ F 3 "" H 6450 4700 50  0001 C CNN
 	1    0    0    -1  
 $EndComp
 Wire Wire Line
-	6450 4550 6450 4700
+	6450 4550 6450 4650
 Wire Wire Line
 	6600 4550 6600 4650
 Wire Wire Line
-	6450 4650 6750 4650
+	6450 4650 6600 4650
 Connection ~ 6450 4650
 Wire Wire Line
 	6750 4650 6750 4550
@@ -743,7 +719,7 @@ Wire Notes Line
 Wire Notes Line
 	6900 6450 6900 5450
 $Comp
-L CTRIM C208
+L PDA_2017.04-rescue:CTRIM C208
 U 1 1 5A3D1A2C
 P 3600 3400
 AR Path="/5654C338/5A3D1A2C" Ref="C208"  Part="1" 
@@ -761,7 +737,7 @@ Wire Wire Line
 	3600 3250 3600 3200
 Connection ~ 3600 3200
 $Comp
-L GND #PWR036
+L power:GND #PWR036
 U 1 1 5A3D1BE2
 P 3600 3650
 AR Path="/5654C338/5A3D1BE2" Ref="#PWR036"  Part="1" 
@@ -778,7 +754,7 @@ $EndComp
 Wire Wire Line
 	3600 3650 3600 3550
 $Comp
-L CTRIM C207
+L PDA_2017.04-rescue:CTRIM C207
 U 1 1 5A3D1CA7
 P 3600 1500
 AR Path="/5654C338/5A3D1CA7" Ref="C207"  Part="1" 
@@ -796,7 +772,7 @@ Wire Wire Line
 	3600 1350 3600 1300
 Connection ~ 3600 1300
 $Comp
-L GND #PWR037
+L power:GND #PWR037
 U 1 1 5A3D1EF6
 P 3600 1750
 AR Path="/5654C338/5A3D1EF6" Ref="#PWR037"  Part="1" 
@@ -834,4 +810,56 @@ Text Notes 2350 1550 0    60   ~ 0
 Murata TZB4-B footprint
 Text Notes 2350 3450 0    60   ~ 0
 Murata TZB4-B footprint
+Wire Wire Line
+	6350 3350 6350 3500
+Wire Wire Line
+	6350 3500 6350 3650
+Wire Wire Line
+	6350 3650 6350 3950
+Wire Wire Line
+	6350 3950 6350 4250
+Wire Wire Line
+	6700 3200 6900 3200
+Wire Wire Line
+	5050 4350 5050 4450
+Wire Wire Line
+	5050 4250 5050 4350
+Wire Wire Line
+	5000 2450 5000 2500
+Wire Wire Line
+	5000 2350 5000 2450
+Wire Wire Line
+	6350 1450 6350 1600
+Wire Wire Line
+	6350 1600 6350 1750
+Wire Wire Line
+	6350 1750 6350 2050
+Wire Wire Line
+	6350 2050 6350 2350
+Wire Wire Line
+	6800 1300 7000 1300
+Wire Wire Line
+	4900 3750 4350 3750
+Wire Wire Line
+	4550 3550 4350 3550
+Wire Wire Line
+	4750 3650 4350 3650
+Wire Wire Line
+	4900 1850 4350 1850
+Wire Wire Line
+	4550 1650 4350 1650
+Wire Wire Line
+	4750 1750 4350 1750
+Wire Wire Line
+	6450 2650 6450 2700
+Wire Wire Line
+	6600 2650 6750 2650
+Wire Wire Line
+	6450 4650 6450 4700
+Wire Wire Line
+	6600 4650 6750 4650
+Wire Wire Line
+	3600 3200 5200 3200
+Wire Wire Line
+	3600 1300 5200 1300
 $EndSCHEMATC

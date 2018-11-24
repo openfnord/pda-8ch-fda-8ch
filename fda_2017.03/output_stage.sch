@@ -1,36 +1,6 @@
-EESchema Schematic File Version 2
-LIBS:power
-LIBS:device
-LIBS:transistors
-LIBS:conn
-LIBS:linear
-LIBS:regul
-LIBS:74xx
-LIBS:cmos4000
-LIBS:adc-dac
-LIBS:memory
-LIBS:xilinx
-LIBS:microcontrollers
-LIBS:dsp
-LIBS:microchip
-LIBS:analog_switches
-LIBS:motorola
-LIBS:texas
-LIBS:intel
-LIBS:audio
-LIBS:interface
-LIBS:digital-audio
-LIBS:philips
-LIBS:display
-LIBS:cypress
-LIBS:siliconi
-LIBS:opto
-LIBS:atmel
-LIBS:contrib
-LIBS:valves
-LIBS:aw
+EESchema Schematic File Version 4
 LIBS:fda_2017.03-cache
-EELAYER 25 0
+EELAYER 26 0
 EELAYER END
 $Descr A4 11693 8268
 encoding utf-8
@@ -47,7 +17,7 @@ $EndDescr
 Text HLabel 2950 3400 0    60   Input ~ 0
 Input
 $Comp
-L C C201
+L fda_2017.03-rescue:C C201
 U 1 1 5654CDB5
 P 7300 3600
 AR Path="/5654C338/5654CDB5" Ref="C201"  Part="1" 
@@ -58,6 +28,7 @@ AR Path="/56587A74/5654CDB5" Ref="C601"  Part="1"
 AR Path="/56587A93/5654CDB5" Ref="C701"  Part="1" 
 AR Path="/56587AB2/5654CDB5" Ref="C801"  Part="1" 
 AR Path="/57DA795D/5654CDB5" Ref="C1001"  Part="1" 
+AR Path="/5654CDB5" Ref="C201"  Part="1" 
 F 0 "C201" H 7325 3700 50  0000 L CNN
 F 1 "DNI" H 7325 3500 50  0000 L CNN
 F 2 "Capacitors_SMD:C_0805" H 7338 3450 30  0001 C CNN
@@ -66,7 +37,7 @@ F 3 "" H 7300 3600 60  0000 C CNN
 	-1   0    0    1   
 $EndComp
 $Comp
-L R R206
+L fda_2017.03-rescue:R R206
 U 1 1 5654CEA7
 P 6150 3300
 AR Path="/5654C338/5654CEA7" Ref="R206"  Part="1" 
@@ -85,7 +56,7 @@ F 3 "" H 6150 3300 30  0000 C CNN
 	0    1    1    0   
 $EndComp
 $Comp
-L R R201
+L fda_2017.03-rescue:R R201
 U 1 1 5654D14A
 P 3350 3400
 AR Path="/5654C338/5654D14A" Ref="R201"  Part="1" 
@@ -104,7 +75,7 @@ F 3 "" H 3350 3400 30  0000 C CNN
 	0    1    1    0   
 $EndComp
 $Comp
-L GND #PWR014
+L power:GND #PWR014
 U 1 1 56645652
 P 7300 3850
 AR Path="/5654C338/56645652" Ref="#PWR014"  Part="1" 
@@ -123,7 +94,7 @@ F 3 "" H 7300 3850 60  0000 C CNN
 	1    0    0    -1  
 $EndComp
 $Comp
-L ADA4899-1 U201
+L awallin:ADA4899-1 U201
 U 1 1 567DA714
 P 4950 3300
 AR Path="/5654C338/567DA714" Ref="U201"  Part="1" 
@@ -143,7 +114,7 @@ F 4 "LMH6609MA/NOPB-ND" H 4900 4050 60  0000 C CNN "Digikey"
 	1    0    0    -1  
 $EndComp
 $Comp
-L GND #PWR015
+L power:GND #PWR015
 U 1 1 567DA9CA
 P 4150 3300
 AR Path="/5654C338/567DA9CA" Ref="#PWR015"  Part="1" 
@@ -163,7 +134,7 @@ F 3 "" H 4150 3300 60  0000 C CNN
 $EndComp
 NoConn ~ 4950 2900
 $Comp
-L GND #PWR016
+L power:GND #PWR016
 U 1 1 567DEB89
 P 7950 3550
 AR Path="/5654C338/567DEB89" Ref="#PWR016"  Part="1" 
@@ -182,7 +153,7 @@ F 3 "" H 7950 3550 60  0000 C CNN
 	1    0    0    -1  
 $EndComp
 $Comp
-L R R202
+L fda_2017.03-rescue:R R202
 U 1 1 569E8DFC
 P 3600 3700
 AR Path="/5654C338/569E8DFC" Ref="R202"  Part="1" 
@@ -201,7 +172,7 @@ F 3 "" H 3600 3700 30  0000 C CNN
 	-1   0    0    1   
 $EndComp
 $Comp
-L GND #PWR017
+L power:GND #PWR017
 U 1 1 569E8E3C
 P 3600 4000
 AR Path="/5654C338/569E8E3C" Ref="#PWR017"  Part="1" 
@@ -220,7 +191,7 @@ F 3 "" H 3600 4000 60  0000 C CNN
 	1    0    0    -1  
 $EndComp
 $Comp
-L R R203
+L fda_2017.03-rescue:R R203
 U 1 1 569E8EE7
 P 5650 3600
 AR Path="/5654C338/569E8EE7" Ref="R203"  Part="1" 
@@ -239,7 +210,7 @@ F 3 "" H 5650 3600 30  0000 C CNN
 	-1   0    0    1   
 $EndComp
 $Comp
-L R R204
+L fda_2017.03-rescue:R R204
 U 1 1 569E8F40
 P 5650 4150
 AR Path="/5654C338/569E8F40" Ref="R204"  Part="1" 
@@ -258,7 +229,7 @@ F 3 "" H 5650 4150 30  0000 C CNN
 	-1   0    0    1   
 $EndComp
 $Comp
-L GND #PWR018
+L power:GND #PWR018
 U 1 1 569E8FA6
 P 5650 4400
 AR Path="/5654C338/569E8FA6" Ref="#PWR018"  Part="1" 
@@ -327,7 +298,7 @@ Wire Wire Line
 	7300 3300 7300 3450
 Connection ~ 7300 3300
 $Comp
-L R R205
+L fda_2017.03-rescue:R R205
 U 1 1 56A04C8E
 P 5900 3600
 AR Path="/5654C338/56A04C8E" Ref="R205"  Part="1" 
@@ -349,7 +320,7 @@ Wire Wire Line
 	5900 3450 5900 3300
 Connection ~ 5900 3300
 $Comp
-L GND #PWR019
+L power:GND #PWR019
 U 1 1 56A04D2A
 P 5900 3900
 AR Path="/5654C338/56A04D2A" Ref="#PWR019"  Part="1" 
@@ -370,7 +341,7 @@ $EndComp
 Wire Wire Line
 	5900 3900 5900 3750
 $Comp
-L C C202
+L fda_2017.03-rescue:C C202
 U 1 1 56CE897D
 P 2500 1250
 AR Path="/5654C338/56CE897D" Ref="C202"  Part="1" 
@@ -381,6 +352,7 @@ AR Path="/56587A74/56CE897D" Ref="C602"  Part="1"
 AR Path="/56587A93/56CE897D" Ref="C702"  Part="1" 
 AR Path="/56587AB2/56CE897D" Ref="C802"  Part="1" 
 AR Path="/57DA795D/56CE897D" Ref="C1002"  Part="1" 
+AR Path="/56CE897D" Ref="C202"  Part="1" 
 F 0 "C202" H 2525 1350 50  0000 L CNN
 F 1 "100n" H 2525 1150 50  0000 L CNN
 F 2 "Capacitors_SMD:C_0805" H 2538 1100 30  0001 C CNN
@@ -389,7 +361,7 @@ F 3 "" H 2500 1250 60  0000 C CNN
 	-1   0    0    1   
 $EndComp
 $Comp
-L R R207
+L fda_2017.03-rescue:R R207
 U 1 1 56CE89DB
 P 2800 1000
 AR Path="/5654C338/56CE89DB" Ref="R207"  Part="1" 
@@ -408,7 +380,7 @@ F 3 "" H 2800 1000 30  0000 C CNN
 	0    1    1    0   
 $EndComp
 $Comp
-L C C204
+L fda_2017.03-rescue:C C204
 U 1 1 56CE8A3C
 P 3100 1250
 AR Path="/5654C338/56CE8A3C" Ref="C204"  Part="1" 
@@ -419,6 +391,7 @@ AR Path="/56587A74/56CE8A3C" Ref="C604"  Part="1"
 AR Path="/56587A93/56CE8A3C" Ref="C704"  Part="1" 
 AR Path="/56587AB2/56CE8A3C" Ref="C804"  Part="1" 
 AR Path="/57DA795D/56CE8A3C" Ref="C1004"  Part="1" 
+AR Path="/56CE8A3C" Ref="C204"  Part="1" 
 F 0 "C204" H 3125 1350 50  0000 L CNN
 F 1 "10u" H 3125 1150 50  0000 L CNN
 F 2 "Capacitors_SMD:C_0805" H 3138 1100 30  0001 C CNN
@@ -427,7 +400,7 @@ F 3 "" H 3100 1250 60  0000 C CNN
 	-1   0    0    1   
 $EndComp
 $Comp
-L GND #PWR020
+L power:GND #PWR020
 U 1 1 56CE8A9C
 P 2500 1450
 AR Path="/5654C338/56CE8A9C" Ref="#PWR020"  Part="1" 
@@ -446,7 +419,7 @@ F 3 "" H 2500 1450 60  0000 C CNN
 	1    0    0    -1  
 $EndComp
 $Comp
-L GND #PWR021
+L power:GND #PWR021
 U 1 1 56CE8AD1
 P 3100 1450
 AR Path="/5654C338/56CE8AD1" Ref="#PWR021"  Part="1" 
@@ -465,7 +438,7 @@ F 3 "" H 3100 1450 60  0000 C CNN
 	1    0    0    -1  
 $EndComp
 $Comp
-L C C203
+L fda_2017.03-rescue:C C203
 U 1 1 56CE8C8C
 P 2600 2050
 AR Path="/5654C338/56CE8C8C" Ref="C203"  Part="1" 
@@ -476,6 +449,7 @@ AR Path="/56587A74/56CE8C8C" Ref="C603"  Part="1"
 AR Path="/56587A93/56CE8C8C" Ref="C703"  Part="1" 
 AR Path="/56587AB2/56CE8C8C" Ref="C803"  Part="1" 
 AR Path="/57DA795D/56CE8C8C" Ref="C1003"  Part="1" 
+AR Path="/56CE8C8C" Ref="C203"  Part="1" 
 F 0 "C203" H 2625 2150 50  0000 L CNN
 F 1 "100n" H 2625 1950 50  0000 L CNN
 F 2 "Capacitors_SMD:C_0805" H 2638 1900 30  0001 C CNN
@@ -484,7 +458,7 @@ F 3 "" H 2600 2050 60  0000 C CNN
 	-1   0    0    1   
 $EndComp
 $Comp
-L R R208
+L fda_2017.03-rescue:R R208
 U 1 1 56CE8C92
 P 2900 1800
 AR Path="/5654C338/56CE8C92" Ref="R208"  Part="1" 
@@ -503,7 +477,7 @@ F 3 "" H 2900 1800 30  0000 C CNN
 	0    1    1    0   
 $EndComp
 $Comp
-L C C205
+L fda_2017.03-rescue:C C205
 U 1 1 56CE8C98
 P 3200 2050
 AR Path="/5654C338/56CE8C98" Ref="C205"  Part="1" 
@@ -514,6 +488,7 @@ AR Path="/56587A74/56CE8C98" Ref="C605"  Part="1"
 AR Path="/56587A93/56CE8C98" Ref="C705"  Part="1" 
 AR Path="/56587AB2/56CE8C98" Ref="C805"  Part="1" 
 AR Path="/57DA795D/56CE8C98" Ref="C1005"  Part="1" 
+AR Path="/56CE8C98" Ref="C205"  Part="1" 
 F 0 "C205" H 3225 2150 50  0000 L CNN
 F 1 "10u" H 3225 1950 50  0000 L CNN
 F 2 "Capacitors_SMD:C_0805" H 3238 1900 30  0001 C CNN
@@ -522,7 +497,7 @@ F 3 "" H 3200 2050 60  0000 C CNN
 	-1   0    0    1   
 $EndComp
 $Comp
-L GND #PWR022
+L power:GND #PWR022
 U 1 1 56CE8C9E
 P 2600 2250
 AR Path="/5654C338/56CE8C9E" Ref="#PWR022"  Part="1" 
@@ -541,7 +516,7 @@ F 3 "" H 2600 2250 60  0000 C CNN
 	1    0    0    -1  
 $EndComp
 $Comp
-L GND #PWR023
+L power:GND #PWR023
 U 1 1 56CE8CA4
 P 3200 2250
 AR Path="/5654C338/56CE8CA4" Ref="#PWR023"  Part="1" 
@@ -600,7 +575,7 @@ amp_v-
 Wire Wire Line
 	4850 3900 4850 3750
 $Comp
-L GND #PWR024
+L power:GND #PWR024
 U 1 1 574D7570
 P 7950 2900
 AR Path="/5654C338/574D7570" Ref="#PWR024"  Part="1" 
@@ -626,7 +601,7 @@ Wire Wire Line
 	7500 2650 7500 3300
 Connection ~ 7500 3300
 $Comp
-L R R209
+L fda_2017.03-rescue:R R209
 U 1 1 58B925F2
 P 6800 3300
 AR Path="/5654C338/58B925F2" Ref="R209"  Part="1" 
@@ -645,7 +620,7 @@ F 3 "" H 6800 3300 30  0000 C CNN
 	0    -1   -1   0   
 $EndComp
 $Comp
-L Conn_Coaxial J201
+L fda_2017.03-rescue:Conn_Coaxial J201
 U 1 1 58B9276A
 P 7950 2650
 AR Path="/5654C338/58B9276A" Ref="J201"  Part="1" 
@@ -665,7 +640,7 @@ F 4 "2293854" H 8350 2550 60  0000 C CNN "Farnell"
 	1    0    0    -1  
 $EndComp
 $Comp
-L Conn_Coaxial J202
+L fda_2017.03-rescue:Conn_Coaxial J202
 U 1 1 58B927ED
 P 7950 3300
 AR Path="/5654C338/58B927ED" Ref="J202"  Part="1" 
@@ -687,7 +662,7 @@ $EndComp
 Wire Wire Line
 	7950 3550 7950 3500
 $Comp
-L L L202
+L fda_2017.03-rescue:L L202
 U 1 1 58B92C8A
 P 2100 1000
 AR Path="/5654C338/58B92C8A" Ref="L202"  Part="1" 
@@ -710,7 +685,7 @@ Wire Wire Line
 Wire Wire Line
 	1950 1000 1650 1000
 $Comp
-L L L201
+L fda_2017.03-rescue:L L201
 U 1 1 58B92E96
 P 2000 1800
 AR Path="/5654C338/58B92E96" Ref="L201"  Part="1" 
@@ -729,7 +704,7 @@ F 3 "" H 2000 1800 50  0001 C CNN
 	0    1    1    0   
 $EndComp
 $Comp
-L C C206
+L fda_2017.03-rescue:C C206
 U 1 1 58C450AF
 P 3800 3700
 AR Path="/5654C338/58C450AF" Ref="C206"  Part="1" 
@@ -740,6 +715,7 @@ AR Path="/56587A74/58C450AF" Ref="C606"  Part="1"
 AR Path="/56587A93/58C450AF" Ref="C706"  Part="1" 
 AR Path="/56587AB2/58C450AF" Ref="C806"  Part="1" 
 AR Path="/57DA795D/58C450AF" Ref="C1006"  Part="1" 
+AR Path="/58C450AF" Ref="C206"  Part="1" 
 F 0 "C206" H 3550 3800 50  0000 L CNN
 F 1 "DNI / 5 pF" H 3350 3600 50  0000 L CNN
 F 2 "Capacitors_SMD:C_0805" H 3838 3550 30  0001 C CNN

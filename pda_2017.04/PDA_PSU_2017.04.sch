@@ -1,36 +1,6 @@
-EESchema Schematic File Version 2
-LIBS:power
-LIBS:device
-LIBS:transistors
-LIBS:conn
-LIBS:linear
-LIBS:regul
-LIBS:74xx
-LIBS:cmos4000
-LIBS:adc-dac
-LIBS:memory
-LIBS:xilinx
-LIBS:microcontrollers
-LIBS:dsp
-LIBS:microchip
-LIBS:analog_switches
-LIBS:motorola
-LIBS:texas
-LIBS:intel
-LIBS:audio
-LIBS:interface
-LIBS:digital-audio
-LIBS:philips
-LIBS:display
-LIBS:cypress
-LIBS:siliconi
-LIBS:opto
-LIBS:atmel
-LIBS:contrib
-LIBS:valves
-LIBS:aw
+EESchema Schematic File Version 4
 LIBS:PDA_2017.04-cache
-EELAYER 25 0
+EELAYER 26 0
 EELAYER END
 $Descr A4 11693 8268
 encoding utf-8
@@ -45,7 +15,7 @@ Comment3 ""
 Comment4 ""
 $EndDescr
 $Comp
-L GND #PWR038
+L power:GND #PWR038
 U 1 1 56579586
 P 8100 3050
 F 0 "#PWR038" H 8100 2800 50  0001 C CNN
@@ -56,7 +26,7 @@ F 3 "" H 8100 3050 60  0000 C CNN
 	1    0    0    -1  
 $EndComp
 $Comp
-L R R401
+L PDA_2017.04-rescue:R R401
 U 1 1 565795A5
 P 9750 3000
 F 0 "R401" V 9830 3000 50  0000 C CNN
@@ -67,7 +37,7 @@ F 3 "" H 9750 3000 30  0000 C CNN
 	1    0    0    -1  
 $EndComp
 $Comp
-L R R402
+L PDA_2017.04-rescue:R R402
 U 1 1 565795DE
 P 9750 3400
 F 0 "R402" V 9830 3400 50  0000 C CNN
@@ -78,9 +48,11 @@ F 3 "" H 9750 3400 30  0000 C CNN
 	1    0    0    -1  
 $EndComp
 $Comp
-L C C403
+L PDA_2017.04-rescue:C C403
 U 1 1 56579679
 P 10150 3000
+AR Path="/56579679" Ref="C403"  Part="1" 
+AR Path="/5655C3C9/56579679" Ref="C403"  Part="1" 
 F 0 "C403" H 10175 3100 50  0000 L CNN
 F 1 "10u" H 10175 2900 50  0000 L CNN
 F 2 "Capacitors_SMD:C_0805" H 10188 2850 30  0001 C CNN
@@ -89,9 +61,11 @@ F 3 "" H 10150 3000 60  0000 C CNN
 	1    0    0    -1  
 $EndComp
 $Comp
-L C C401
+L PDA_2017.04-rescue:C C401
 U 1 1 56579846
 P 7550 3000
+AR Path="/56579846" Ref="C401"  Part="1" 
+AR Path="/5655C3C9/56579846" Ref="C401"  Part="1" 
 F 0 "C401" H 7575 3100 50  0000 L CNN
 F 1 "10n" H 7575 2900 50  0000 L CNN
 F 2 "Capacitors_SMD:C_0805" H 7588 2850 30  0001 C CNN
@@ -100,7 +74,7 @@ F 3 "" H 7550 3000 60  0000 C CNN
 	1    0    0    -1  
 $EndComp
 $Comp
-L Conn_01x02 P401
+L PDA_2017.04-rescue:Conn_01x02 P401
 U 1 1 56579A43
 P 2650 1800
 AR Path="/56579A43" Ref="P401"  Part="1" 
@@ -117,7 +91,7 @@ Obsolete:\nFarnell 9621261 \nTDK  ZJYS51R5-2PT-01  \n\nReplacement:\nBourns  SRF
 Text Notes 2650 1550 0    60   ~ 0
 DC-supply
 $Comp
-L CM-CHOKE T401
+L awallin:CM-CHOKE T401
 U 1 1 5658518C
 P 2600 2850
 F 0 "T401" H 2600 3100 70  0000 C CNN
@@ -130,7 +104,7 @@ $EndComp
 Text Notes 1550 2500 0    60   ~ 0
 9555986\nDO-214AC
 $Comp
-L D D401
+L PDA_2017.04-rescue:D D401
 U 1 1 56585249
 P 1700 2750
 F 0 "D401" H 1700 2850 50  0000 C CNN
@@ -163,9 +137,11 @@ Wire Wire Line
 Wire Wire Line
 	3100 1800 2850 1800
 $Comp
-L C C404
+L PDA_2017.04-rescue:C C404
 U 1 1 565E1B1A
 P 7300 3000
+AR Path="/565E1B1A" Ref="C404"  Part="1" 
+AR Path="/5655C3C9/565E1B1A" Ref="C404"  Part="1" 
 F 0 "C404" H 7325 3100 50  0000 L CNN
 F 1 "10u" H 7325 2900 50  0000 L CNN
 F 2 "Capacitors_SMD:C_0805" H 7338 2850 30  0001 C CNN
@@ -178,7 +154,7 @@ Wire Wire Line
 Wire Wire Line
 	1800 2950 2100 2950
 $Comp
-L LT1963A U301
+L awallin:LT1963A U301
 U 1 1 586E1236
 P 8700 2500
 F 0 "U301" H 8850 2000 60  0000 C CNN
@@ -189,7 +165,7 @@ F 3 "" H 8700 2500 60  0001 C CNN
 	1    0    0    -1  
 $EndComp
 $Comp
-L GND #PWR039
+L power:GND #PWR039
 U 1 1 586E13C9
 P 8700 3650
 F 0 "#PWR039" H 8700 3400 50  0001 C CNN
@@ -208,10 +184,10 @@ Wire Wire Line
 Wire Wire Line
 	9500 3200 9750 3200
 Wire Wire Line
-	9750 3150 9750 3250
+	9750 3150 9750 3200
 Connection ~ 9750 3200
 Wire Wire Line
-	9200 2750 10600 2750
+	9200 2750 9750 2750
 Wire Wire Line
 	9750 2750 9750 2850
 Wire Wire Line
@@ -219,7 +195,7 @@ Wire Wire Line
 Connection ~ 9750 2750
 Connection ~ 10150 2750
 $Comp
-L GND #PWR040
+L power:GND #PWR040
 U 1 1 586E17FC
 P 9750 3600
 F 0 "#PWR040" H 9750 3350 50  0001 C CNN
@@ -230,7 +206,7 @@ F 3 "" H 9750 3600 60  0000 C CNN
 	1    0    0    -1  
 $EndComp
 $Comp
-L GND #PWR041
+L power:GND #PWR041
 U 1 1 586E1825
 P 10150 3200
 F 0 "#PWR041" H 10150 2950 50  0001 C CNN
@@ -253,7 +229,7 @@ Wire Wire Line
 Wire Wire Line
 	8100 2850 8100 2750
 Wire Wire Line
-	5800 2750 8250 2750
+	5800 2750 7300 2750
 Wire Wire Line
 	7550 2750 7550 2850
 Connection ~ 8100 2750
@@ -261,7 +237,7 @@ Wire Wire Line
 	7300 2750 7300 2850
 Connection ~ 7550 2750
 $Comp
-L GND #PWR042
+L power:GND #PWR042
 U 1 1 586E19B6
 P 7450 3250
 F 0 "#PWR042" H 7450 3000 50  0001 C CNN
@@ -274,14 +250,14 @@ $EndComp
 Wire Wire Line
 	7450 3250 7450 3200
 Wire Wire Line
-	7050 3200 7550 3200
+	7050 3200 7300 3200
 Wire Wire Line
 	7550 3200 7550 3150
 Wire Wire Line
 	7300 3200 7300 3150
 Connection ~ 7450 3200
 $Comp
-L BNX025_FILTER F301
+L awallin:BNX025_FILTER F301
 U 1 1 586E1D3D
 P 5150 2600
 F 0 "F301" H 5350 2400 60  0000 C CNN
@@ -308,7 +284,7 @@ Connection ~ 7300 2750
 Text HLabel 10600 2750 2    60   Input ~ 0
 Vout
 $Comp
-L LED D301
+L PDA_2017.04-rescue:LED D301
 U 1 1 58E40911
 P 10450 3200
 F 0 "D301" H 10450 3300 50  0000 C CNN
@@ -319,7 +295,7 @@ F 3 "" H 10450 3200 50  0001 C CNN
 	0    -1   -1   0   
 $EndComp
 $Comp
-L R R301
+L PDA_2017.04-rescue:R R301
 U 1 1 58E40A0F
 P 10450 3600
 F 0 "R301" V 10530 3600 50  0000 C CNN
@@ -330,7 +306,7 @@ F 3 "" H 10450 3600 30  0000 C CNN
 	1    0    0    -1  
 $EndComp
 $Comp
-L GND #PWR043
+L power:GND #PWR043
 U 1 1 58E40A6D
 P 10450 3850
 F 0 "#PWR043" H 10450 3600 50  0001 C CNN
@@ -343,12 +319,12 @@ $EndComp
 Wire Wire Line
 	10450 3850 10450 3750
 Wire Wire Line
-	10450 3450 10450 3350
+	10450 3450 10450 3400
 Wire Wire Line
-	10450 3050 10450 2750
+	10450 3050 10450 2950
 Connection ~ 10450 2750
 $Comp
-L TEST_2P J301
+L PDA_2017.04-rescue:TEST_2P J301
 U 1 1 58E40CD0
 P 10300 2450
 F 0 "J301" H 10300 2510 50  0000 C CNN
@@ -362,7 +338,7 @@ Wire Wire Line
 	10300 2650 10300 2750
 Connection ~ 10300 2750
 $Comp
-L GND #PWR044
+L power:GND #PWR044
 U 1 1 58E40D78
 P 10300 2150
 F 0 "#PWR044" H 10300 1900 50  0001 C CNN
@@ -389,7 +365,7 @@ Wire Notes Line
 Wire Notes Line
 	6950 6450 6950 5500
 $Comp
-L LED D302
+L PDA_2017.04-rescue:LED D302
 U 1 1 5A467D43
 P 10750 3200
 F 0 "D302" H 10750 3300 50  0000 C CNN
@@ -409,4 +385,28 @@ Wire Wire Line
 Wire Wire Line
 	10750 2950 10450 2950
 Connection ~ 10450 2950
+Wire Wire Line
+	9750 3200 9750 3250
+Wire Wire Line
+	9750 2750 10150 2750
+Wire Wire Line
+	10150 2750 10300 2750
+Wire Wire Line
+	8100 2750 8250 2750
+Wire Wire Line
+	7550 2750 8100 2750
+Wire Wire Line
+	7450 3200 7550 3200
+Wire Wire Line
+	7300 3200 7450 3200
+Wire Wire Line
+	7300 2750 7550 2750
+Wire Wire Line
+	10450 2750 10600 2750
+Wire Wire Line
+	10300 2750 10450 2750
+Wire Wire Line
+	10450 3400 10450 3350
+Wire Wire Line
+	10450 2950 10450 2750
 $EndSCHEMATC
