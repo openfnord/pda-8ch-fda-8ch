@@ -258,24 +258,24 @@ Wire Wire Line
 Wire Wire Line
 	3900 3200 3900 3400
 Wire Wire Line
-	3900 3400 3500 3400
+	3900 3400 3800 3400
 Wire Wire Line
 	5650 3300 5650 3450
 Wire Wire Line
-	5500 3300 6000 3300
+	5500 3300 5650 3300
 Wire Wire Line
 	4400 3200 3900 3200
 Wire Wire Line
 	4500 3300 4150 3300
 Wire Wire Line
-	3600 4000 3600 3850
+	3600 4000 3600 3900
 Wire Wire Line
 	3600 3550 3600 3400
 Connection ~ 3600 3400
 Wire Wire Line
 	5650 4400 5650 4300
 Wire Wire Line
-	5650 4000 5650 3750
+	5650 4000 5650 3950
 Wire Wire Line
 	5650 3950 5300 3950
 Wire Wire Line
@@ -293,7 +293,7 @@ Wire Wire Line
 Wire Wire Line
 	7300 3850 7300 3750
 Wire Wire Line
-	6950 3300 7800 3300
+	6950 3300 7300 3300
 Wire Wire Line
 	7300 3300 7300 3450
 Connection ~ 7300 3300
@@ -544,11 +544,11 @@ Wire Wire Line
 Wire Wire Line
 	3100 1100 3100 1000
 Wire Wire Line
-	2950 1000 3300 1000
+	2950 1000 3100 1000
 Wire Wire Line
 	1850 1800 1650 1800
 Wire Wire Line
-	2150 1800 2750 1800
+	2150 1800 2600 1800
 Wire Wire Line
 	2600 1900 2600 1800
 Connection ~ 2600 1800
@@ -559,7 +559,7 @@ Wire Wire Line
 Wire Wire Line
 	3200 1900 3200 1800
 Wire Wire Line
-	3050 1800 3350 1800
+	3050 1800 3200 1800
 Text Label 3300 1000 0    60   ~ 0
 amp_v+
 Connection ~ 3100 1000
@@ -681,7 +681,7 @@ F 3 "" H 2100 1000 50  0001 C CNN
 	0    1    1    0   
 $EndComp
 Wire Wire Line
-	2250 1000 2650 1000
+	2250 1000 2500 1000
 Wire Wire Line
 	1950 1000 1650 1000
 $Comp
@@ -741,8 +741,32 @@ Wire Notes Line
 	11150 6400 6950 6400
 Wire Notes Line
 	6950 6400 6950 5450
-Text Notes 6350 3150 0    60   ~ 0
-R209: use 100nF cap\nfor AC-coupled Output
+Text Notes 6100 3000 0    60   ~ 0
+R209: use 100nF cap\nfor AC-coupled Output\nuse C0G or other low-temco\nto avoid phase-drift
 Text Notes 2350 4650 0    60   ~ 0
 C206 is used to limit gain-peaking \nand BW variations among the 8 outputs.\n\nRC-filter with R201\nC206 = 5 pF limits BW to ca 30 MHz 
+Wire Wire Line
+	3600 3400 3500 3400
+Wire Wire Line
+	5650 3950 5650 3750
+Wire Wire Line
+	5650 3300 5900 3300
+Wire Wire Line
+	7300 3300 7500 3300
+Wire Wire Line
+	5900 3300 6000 3300
+Wire Wire Line
+	2500 1000 2650 1000
+Wire Wire Line
+	2600 1800 2750 1800
+Wire Wire Line
+	3100 1000 3300 1000
+Wire Wire Line
+	3200 1800 3350 1800
+Wire Wire Line
+	7500 3300 7800 3300
+Wire Wire Line
+	3600 3900 3600 3850
+Wire Wire Line
+	3800 3400 3600 3400
 $EndSCHEMATC

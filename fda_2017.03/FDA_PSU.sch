@@ -36,8 +36,8 @@ F 3 "" H 6100 4250 60  0000 C CNN
 	1    6100 4250
 	1    0    0    -1  
 $EndComp
-Text Notes 1600 4250 0    60   ~ 0
-Obsolete:\nFarnell 9621261 \nTDK  ZJYS51R5-2PT-01  \n\nReplacement:\nSRF0905-100YCT-ND
+Text Notes 1700 4350 0    60   ~ 0
+Obsolete!\nFarnell 9621261 \nTDK  ZJYS51R5-2PT-01  \nObsolete!\n\nReplacement:\nSRF0905-100YCT-ND
 $Comp
 L awallin:CM-CHOKE T901
 U 1 1 5658518C
@@ -520,7 +520,7 @@ Wire Wire Line
 	3800 3650 3800 3700
 Connection ~ 3800 3700
 Wire Wire Line
-	2650 3700 3200 3700
+	2650 3700 2800 3700
 Wire Wire Line
 	2650 3700 2650 3600
 Wire Wire Line
@@ -528,7 +528,7 @@ Wire Wire Line
 Wire Wire Line
 	2650 3400 2650 3300
 Wire Wire Line
-	2650 3300 3200 3300
+	2650 3300 2800 3300
 Wire Wire Line
 	2650 3400 2600 3400
 Wire Wire Line
@@ -608,11 +608,11 @@ F 3 "" H 8850 4650 50  0000 C CNN
 	1    0    0    -1  
 $EndComp
 Wire Wire Line
-	8850 4400 8850 4500
+	8850 4400 8850 4450
 Wire Wire Line
 	8450 4400 8450 4450
 Wire Wire Line
-	8200 4450 8850 4450
+	8200 4450 8450 4450
 Connection ~ 8850 4450
 Connection ~ 8450 4450
 $Comp
@@ -645,7 +645,7 @@ Wire Wire Line
 	9350 4500 9350 4400
 Connection ~ 9350 4050
 Wire Wire Line
-	6000 4050 7050 4050
+	6000 4050 6100 4050
 Wire Wire Line
 	6100 4050 6100 4100
 Wire Wire Line
@@ -704,7 +704,7 @@ $EndComp
 Wire Wire Line
 	8850 1700 8850 1750
 Wire Wire Line
-	8850 2050 8850 2150
+	8850 2050 8850 2100
 Connection ~ 8850 2100
 $Comp
 L power:GND #PWR096
@@ -748,7 +748,7 @@ F 3 "" H 6250 1900 60  0000 C CNN
 	1    0    0    -1  
 $EndComp
 Wire Wire Line
-	6100 1700 7050 1700
+	6100 1700 6250 1700
 Wire Wire Line
 	6250 1700 6250 1750
 Wire Wire Line
@@ -756,7 +756,6 @@ Wire Wire Line
 Wire Wire Line
 	6950 1800 6950 1700
 Connection ~ 6950 1700
-Connection ~ 6850 1700
 $Comp
 L power:GND #PWR098
 U 1 1 56D1E4C1
@@ -802,7 +801,7 @@ LDO_IN_POS
 Wire Wire Line
 	4900 3650 4900 3550
 Wire Wire Line
-	4850 3400 5350 3400
+	4850 3400 5100 3400
 Text GLabel 6100 1700 0    60   Input ~ 0
 LDO_IN_POS
 Connection ~ 6250 1700
@@ -885,7 +884,7 @@ Wire Wire Line
 	3800 5950 3800 6000
 Connection ~ 3800 6000
 Wire Wire Line
-	2650 6000 3100 6000
+	2650 6000 2800 6000
 Wire Wire Line
 	2650 6000 2650 5900
 Wire Wire Line
@@ -893,7 +892,7 @@ Wire Wire Line
 Wire Wire Line
 	2650 5700 2650 5600
 Wire Wire Line
-	2650 5600 3100 5600
+	2650 5600 2800 5600
 Wire Wire Line
 	2650 5700 2600 5700
 Wire Wire Line
@@ -922,7 +921,7 @@ LDO_IN_NEG
 Wire Wire Line
 	4900 5950 4900 5850
 Wire Wire Line
-	4850 5700 5350 5700
+	4850 5700 5050 5700
 Text GLabel 6000 4050 0    60   Input ~ 0
 LDO_IN_NEG
 Connection ~ 6100 4050
@@ -987,7 +986,7 @@ Wire Wire Line
 Wire Wire Line
 	6950 4250 6950 4300
 Wire Wire Line
-	8000 4050 10050 4050
+	8000 4050 8450 4050
 Wire Wire Line
 	8450 4050 8450 4100
 Wire Wire Line
@@ -1021,7 +1020,7 @@ F 4 "2068045" H 7500 3850 60  0000 C CNN "Farnell"
 	1    0    0    -1  
 $EndComp
 Wire Wire Line
-	7500 4850 7500 5050
+	7500 4850 7500 4900
 Wire Wire Line
 	6850 4050 6850 5050
 Connection ~ 6850 4050
@@ -1053,9 +1052,9 @@ F 3 "" H 7500 2700 50  0000 C CNN
 	1    0    0    -1  
 $EndComp
 Wire Wire Line
-	7500 2500 7500 2700
+	7500 2500 7500 2550
 Wire Wire Line
-	8000 1700 10150 1700
+	8000 1700 8850 1700
 Wire Wire Line
 	8850 2100 8150 2100
 Wire Wire Line
@@ -8334,7 +8333,7 @@ A6 14 08 04 02 81 40 20 F4 00 9A 52 20 10 08 04 02 81 D0 03 68 4A 81 40 20 10 08
 EndData
 $EndBitmap
 Text Notes 3150 4400 0    60   ~ 0
-digikey 587-1754-1-ND\nferrite bead 1210-size\nalternative: 2u2 Inductor
+digikey 587-1754-1-ND\nferrite bead 1210-size\n\nalternative: 2u2 Inductor
 Wire Notes Line
 	5450 3100 5450 700 
 Wire Notes Line
@@ -8414,9 +8413,9 @@ F 3 "" H 9900 2550 50  0000 C CNN
 	1    0    0    -1  
 $EndComp
 Wire Wire Line
-	9800 4900 9800 4800
+	9800 4900 9800 4850
 Wire Wire Line
-	9800 4500 9800 4400
+	9800 4500 9800 4450
 Wire Wire Line
 	9800 4100 9800 4050
 Connection ~ 9800 4050
@@ -8424,9 +8423,9 @@ Wire Wire Line
 	9900 1750 9900 1700
 Connection ~ 9900 1700
 Wire Wire Line
-	9900 2050 9900 2150
+	9900 2050 9900 2100
 Wire Wire Line
-	9900 2450 9900 2550
+	9900 2450 9900 2500
 $Comp
 L fda_2017.03-rescue:TEST_2P J902
 U 1 1 58B9E3B4
@@ -8525,9 +8524,9 @@ $EndComp
 Wire Wire Line
 	5900 5700 5650 5700
 Wire Wire Line
-	3400 6000 4000 6000
+	3400 6000 3800 6000
 Wire Wire Line
-	3400 5600 4000 5600
+	3400 5600 3800 5600
 $Comp
 L fda_2017.03-rescue:L L903
 U 1 1 58E14C4D
@@ -8562,9 +8561,9 @@ F 3 "" H 5500 3400 50  0001 C CNN
 	0    1    1    0   
 $EndComp
 Wire Wire Line
-	3500 3700 4000 3700
+	3500 3700 3800 3700
 Wire Wire Line
-	3500 3300 4000 3300
+	3500 3300 3800 3300
 Wire Wire Line
 	5950 3400 5650 3400
 $Comp
@@ -8665,4 +8664,76 @@ Wire Wire Line
 Connection ~ 9900 2100
 Text Notes 8800 3200 0    60   ~ 0
 Through-hole LEDs e.g. SunLED "side look lamp"\n1497-1360-ND (red, 2V 20mA)\n1497-1358-ND (yellow, 2.1V 20mA)
+Wire Wire Line
+	3800 3300 4000 3300
+Wire Wire Line
+	3800 3700 4000 3700
+Wire Wire Line
+	2800 3300 3200 3300
+Wire Wire Line
+	2800 3700 3200 3700
+Wire Wire Line
+	8850 4450 8850 4500
+Wire Wire Line
+	8450 4450 8850 4450
+Wire Wire Line
+	9350 4050 9800 4050
+Wire Wire Line
+	6950 4050 7050 4050
+Wire Wire Line
+	8850 2100 8850 2150
+Wire Wire Line
+	8850 1700 9350 1700
+Wire Wire Line
+	9350 1700 9900 1700
+Wire Wire Line
+	6950 1700 7050 1700
+Wire Wire Line
+	3800 5600 4000 5600
+Wire Wire Line
+	3800 6000 4000 6000
+Wire Wire Line
+	2800 5600 3100 5600
+Wire Wire Line
+	2800 6000 3100 6000
+Wire Wire Line
+	6100 4050 6850 4050
+Wire Wire Line
+	5050 5700 5350 5700
+Wire Wire Line
+	5100 3400 5350 3400
+Wire Wire Line
+	8450 4050 8850 4050
+Wire Wire Line
+	8850 4050 9350 4050
+Wire Wire Line
+	6850 4050 6950 4050
+Wire Wire Line
+	9800 4050 9950 4050
+Wire Wire Line
+	9900 1700 10050 1700
+Wire Wire Line
+	10050 1700 10150 1700
+Wire Wire Line
+	9950 4050 10050 4050
+Wire Wire Line
+	7500 2550 7500 2650
+Wire Wire Line
+	7500 2650 7500 2700
+Wire Wire Line
+	7500 4900 7500 5000
+Wire Wire Line
+	7500 5000 7500 5050
+Wire Wire Line
+	9800 4850 9800 4800
+Wire Wire Line
+	9800 4450 9800 4400
+Wire Wire Line
+	9900 2500 9900 2550
+Wire Wire Line
+	9900 2100 9900 2150
+Wire Wire Line
+	6250 1700 6950 1700
+Text Notes 750  6550 0    60   ~ 0
+PSU suggestion:\nXP Power EML15US09-S\nDigikey: 1470-2615-ND\n(two pcs, outputs in series for -Vin, GNDin, +Vin) 
 $EndSCHEMATC
