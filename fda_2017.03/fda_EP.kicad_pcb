@@ -10609,7 +10609,7 @@
   (gr_text IN (at 65 79) (layer F.SilkS)
     (effects (font (size 1.5 1.5) (thickness 0.3)))
   )
-  (gr_text "Frequency Distribution Amplifier 2018.11\nLicensed under CERN OHL v.1.2 or later, http://ohwr.org/cernohl\nhttps://www.ohwr.org/projects/pda-8ch-fda-8ch\nDesign Anders Wallin 2017-2018" (at 89.75 112.5) (layer F.SilkS)
+  (gr_text "Frequency Distribution Amplifier 2018.11-EP\nLicensed under CERN OHL v.1.2 or later, http://ohwr.org/cernohl\nhttps://www.ohwr.org/projects/pda-8ch-fda-8ch\nDesign Anders Wallin 2017-2018" (at 89.75 112.5) (layer F.SilkS)
     (effects (font (size 1.5 1.5) (thickness 0.3)) (justify left))
   )
   (gr_line (start 55 94.5) (end 210 94.5) (angle 90) (layer Dwgs.User) (width 0.2))
