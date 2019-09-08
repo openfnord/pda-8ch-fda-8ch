@@ -1,6 +1,6 @@
 This is the README file for the 1:8 pulse/frequency distribution
 amplifier project on ohwr.org at
-https://www.ohwr.org/projects/pda-8ch-fda-8ch
+https://www.ohwr.org/project/pda-8ch-fda-8ch
 Anders Wallin (anders.e.e.wallin "at" gmail.com), October 2017.
 For licensing, see LICENSE.txt
 
