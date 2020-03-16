@@ -536,23 +536,12 @@ $EndComp
 $Comp
 L power:GND #PWR091
 U 1 1 56D1B6F0
-P 6950 4300
-F 0 "#PWR091" H 6950 4050 50  0001 C CNN
-F 1 "GND" H 6950 4150 50  0000 C CNN
-F 2 "" H 6950 4300 50  0000 C CNN
-F 3 "" H 6950 4300 50  0000 C CNN
-	1    6950 4300
-	1    0    0    -1  
-$EndComp
-$Comp
-L power:GND #PWR092
-U 1 1 56D1B88A
-P 7000 1950
-F 0 "#PWR092" H 7000 1700 50  0001 C CNN
-F 1 "GND" H 7000 1800 50  0000 C CNN
-F 2 "" H 7000 1950 50  0000 C CNN
-F 3 "" H 7000 1950 50  0000 C CNN
-	1    7000 1950
+P 7450 4500
+F 0 "#PWR091" H 7450 4250 50  0001 C CNN
+F 1 "GND" H 7450 4350 50  0000 C CNN
+F 2 "" H 7450 4500 50  0000 C CNN
+F 3 "" H 7450 4500 50  0000 C CNN
+	1    7450 4500
 	1    0    0    -1  
 $EndComp
 $Comp
@@ -935,20 +924,12 @@ Wire Wire Line
 Text Notes 750  1900 0    60   ~ 0
 DC INPUT
 Wire Wire Line
-	7050 4250 6950 4250
-Wire Wire Line
-	6950 4250 6950 4300
-Wire Wire Line
-	8000 4050 8450 4050
-Wire Wire Line
 	8450 4050 8450 4100
 Wire Wire Line
 	8850 4050 8850 4100
 Connection ~ 8450 4050
 Wire Wire Line
 	8200 4450 8200 4150
-Wire Wire Line
-	8200 4150 8000 4150
 Connection ~ 8850 4050
 Text Notes 8950 4300 0    60   ~ 0
 R2
@@ -961,59 +942,22 @@ COUT
 Text Notes 6200 4300 0    60   ~ 0
 CIN
 $Comp
-L fda_2017.03-rescue:LT3015-awallin U2
-U 1 1 586D1020
-P 7500 3800
-F 0 "U2" H 7500 3650 60  0000 C CNN
-F 1 "LT3015" H 7500 3750 60  0000 C CNN
-F 2 "TO_SOT_Packages_SMD:TO-263-5Lead" H 7500 3800 60  0001 C CNN
-F 3 "" H 7500 3800 60  0001 C CNN
-F 4 "2068045" H 7500 3850 60  0000 C CNN "Farnell"
-	1    7500 3800
-	1    0    0    -1  
-$EndComp
-Wire Wire Line
-	7500 4850 7500 4900
-Wire Wire Line
-	6850 4050 6850 5050
-Connection ~ 6850 4050
-$Comp
-L fda_2017.03-rescue:LT1963A-awallin U1
-U 1 1 586D156D
-P 7500 1450
-F 0 "U1" H 7650 950 60  0000 C CNN
-F 1 "LT1963A" H 7500 1350 60  0000 C CNN
-F 2 "TO_SOT_Packages_SMD:TO-263-5Lead" H 7500 1450 60  0001 C CNN
-F 3 "" H 7500 1450 60  0001 C CNN
-F 4 "1273625" H 7500 1450 60  0000 C CNN "Farnell"
-	1    7500 1450
-	1    0    0    -1  
-$EndComp
-Wire Wire Line
-	7050 1900 7000 1900
-Wire Wire Line
-	7000 1900 7000 1950
-$Comp
 L power:GND #PWR0103
 U 1 1 586D19EC
-P 7500 2700
-F 0 "#PWR0103" H 7500 2450 50  0001 C CNN
-F 1 "GND" H 7500 2550 50  0000 C CNN
-F 2 "" H 7500 2700 50  0000 C CNN
-F 3 "" H 7500 2700 50  0000 C CNN
-	1    7500 2700
+P 7450 2300
+F 0 "#PWR0103" H 7450 2050 50  0001 C CNN
+F 1 "GND" H 7450 2150 50  0000 C CNN
+F 2 "" H 7450 2300 50  0000 C CNN
+F 3 "" H 7450 2300 50  0000 C CNN
+	1    7450 2300
 	1    0    0    -1  
 $EndComp
 Wire Wire Line
-	7500 2500 7500 2550
-Wire Wire Line
-	8000 1700 8850 1700
+	7450 2100 7450 2150
 Wire Wire Line
 	8850 2100 8150 2100
 Wire Wire Line
 	8150 2100 8150 1800
-Wire Wire Line
-	8150 1800 8000 1800
 Text Notes 8950 1950 0    60   ~ 0
 R2
 Text Notes 8950 2350 0    60   ~ 0
@@ -8522,39 +8466,31 @@ Wire Wire Line
 $Comp
 L fda_2017.03-rescue:Conn_01x02 J904
 U 1 1 5960CE97
-P 7950 2550
-F 0 "J904" H 7950 2700 50  0000 C CNN
-F 1 "HEATSINK" V 8050 2550 50  0000 C CNN
-F 2 "awallinKiCadFootprints:Heatsink_Fisher_TO263" H 7950 2550 50  0001 C CNN
-F 3 "" H 7950 2550 50  0001 C CNN
-	1    7950 2550
+P 7900 2150
+F 0 "J904" H 7900 2300 50  0000 C CNN
+F 1 "HEATSINK" V 8000 2150 50  0000 C CNN
+F 2 "awallinKiCadFootprints:Heatsink_Fisher_TO263" H 7900 2150 50  0001 C CNN
+F 3 "" H 7900 2150 50  0001 C CNN
+	1    7900 2150
 	1    0    0    -1  
 $EndComp
 Wire Wire Line
-	7750 2550 7500 2550
-Connection ~ 7500 2550
+	7700 2150 7450 2150
+Connection ~ 7450 2150
 Wire Wire Line
-	7750 2650 7500 2650
-Connection ~ 7500 2650
+	7700 2250 7450 2250
+Connection ~ 7450 2250
 $Comp
 L fda_2017.03-rescue:Conn_01x02 J903
 U 1 1 5960D648
-P 7900 4900
-F 0 "J903" H 7900 5050 50  0000 C CNN
-F 1 "HEATSINK" V 8000 4900 50  0000 C CNN
-F 2 "awallinKiCadFootprints:Heatsink_Fisher_TO263" H 7900 4900 50  0001 C CNN
-F 3 "" H 7900 4900 50  0001 C CNN
-	1    7900 4900
-	1    0    0    -1  
+P 6700 4350
+F 0 "J903" H 6700 4500 50  0000 C CNN
+F 1 "HEATSINK" V 6800 4350 50  0000 C CNN
+F 2 "awallinKiCadFootprints:Heatsink_Fisher_TO263" H 6700 4350 50  0001 C CNN
+F 3 "" H 6700 4350 50  0001 C CNN
+	1    6700 4350
+	0    1    1    0   
 $EndComp
-Wire Wire Line
-	6850 5050 7500 5050
-Wire Wire Line
-	7700 4900 7500 4900
-Connection ~ 7500 4900
-Wire Wire Line
-	7700 5000 7500 5000
-Connection ~ 7500 5000
 Text Notes 10050 2350 0    60   ~ 0
 20mA
 Text Notes 9950 4700 0    60   ~ 0
@@ -8646,8 +8582,6 @@ Wire Wire Line
 Wire Wire Line
 	2800 6000 3100 6000
 Wire Wire Line
-	6100 4050 6850 4050
-Wire Wire Line
 	5050 5700 5350 5700
 Wire Wire Line
 	5100 3400 5350 3400
@@ -8655,8 +8589,6 @@ Wire Wire Line
 	8450 4050 8850 4050
 Wire Wire Line
 	8850 4050 9350 4050
-Wire Wire Line
-	6850 4050 6950 4050
 Wire Wire Line
 	9800 4050 9950 4050
 Wire Wire Line
@@ -8666,13 +8598,9 @@ Wire Wire Line
 Wire Wire Line
 	9950 4050 10050 4050
 Wire Wire Line
-	7500 2550 7500 2650
+	7450 2150 7450 2250
 Wire Wire Line
-	7500 2650 7500 2700
-Wire Wire Line
-	7500 4900 7500 5000
-Wire Wire Line
-	7500 5000 7500 5050
+	7450 2250 7450 2300
 Wire Wire Line
 	9800 4850 9800 4800
 Wire Wire Line
@@ -8733,4 +8661,48 @@ Wire Wire Line
 	4800 5800 4900 5800
 Wire Wire Line
 	4900 5800 4900 5950
+$Comp
+L Regulator_Linear:LT1963AEQ U901
+U 1 1 5E74807E
+P 7450 1800
+F 0 "U901" H 7450 2167 50  0000 C CNN
+F 1 "LT1963AEQ" H 7450 2076 50  0000 C CNN
+F 2 "Package_TO_SOT_SMD:TO-263-5_TabPin3" H 7450 1350 50  0001 C CNN
+F 3 "https://www.analog.com/media/en/technical-documentation/data-sheets/1963aff.pdf" H 7450 1250 50  0001 C CNN
+	1    7450 1800
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	7850 1800 8150 1800
+Wire Wire Line
+	7850 1700 8850 1700
+$Comp
+L Regulator_Linear:LT3015Q U902
+U 1 1 5E76B664
+P 7450 4150
+F 0 "U902" H 7450 4517 50  0000 C CNN
+F 1 "LT3015Q" H 7450 4426 50  0000 C CNN
+F 2 "Package_TO_SOT_SMD:TO-263-5_TabPin3" H 7450 3800 50  0001 C CNN
+F 3 "https://www.analog.com/media/en/technical-documentation/data-sheets/3015fb.pdf" H 7450 4150 50  0001 C CNN
+	1    7450 4150
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	7450 4500 7450 4450
+Wire Wire Line
+	7850 4150 8200 4150
+Wire Wire Line
+	7850 4050 8450 4050
+Wire Wire Line
+	6100 4050 6600 4050
+Wire Wire Line
+	6700 4150 6700 4050
+Connection ~ 6700 4050
+Wire Wire Line
+	6700 4050 6950 4050
+Wire Wire Line
+	6600 4150 6600 4050
+Connection ~ 6600 4050
+Wire Wire Line
+	6600 4050 6700 4050
 $EndSCHEMATC
