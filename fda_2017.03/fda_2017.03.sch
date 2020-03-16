@@ -1,6 +1,5 @@
 EESchema Schematic File Version 4
-LIBS:fda_2017.03-cache
-EELAYER 26 0
+EELAYER 30 0
 EELAYER END
 $Descr A4 11693 8268
 encoding utf-8
@@ -159,50 +158,6 @@ Connection ~ 6750 1850
 Wire Wire Line
 	7300 850  6750 850 
 Connection ~ 6750 1350
-$Comp
-L fda_2017.03-rescue:Conn_01x01 P112
-U 1 1 565889E2
-P 1650 6550
-F 0 "P112" H 1650 6650 50  0000 C CNN
-F 1 "CONN_01X01" V 1750 6550 50  0000 C CNN
-F 2 "Mounting_Holes:MountingHole_3mm_Pad_Via" H 1650 6550 60  0001 C CNN
-F 3 "" H 1650 6550 60  0000 C CNN
-	1    1650 6550
-	0    1    1    0   
-$EndComp
-$Comp
-L fda_2017.03-rescue:Conn_01x01 P113
-U 1 1 56588AC7
-P 2150 6550
-F 0 "P113" H 2150 6650 50  0000 C CNN
-F 1 "CONN_01X01" V 2250 6550 50  0000 C CNN
-F 2 "Mounting_Holes:MountingHole_3mm_Pad_Via" H 2150 6550 60  0001 C CNN
-F 3 "" H 2150 6550 60  0000 C CNN
-	1    2150 6550
-	0    1    1    0   
-$EndComp
-$Comp
-L fda_2017.03-rescue:Conn_01x01 P114
-U 1 1 56588B64
-P 2650 6550
-F 0 "P114" H 2650 6650 50  0000 C CNN
-F 1 "CONN_01X01" V 2750 6550 50  0000 C CNN
-F 2 "Mounting_Holes:MountingHole_3mm_Pad_Via" H 2650 6550 60  0001 C CNN
-F 3 "" H 2650 6550 60  0000 C CNN
-	1    2650 6550
-	0    1    1    0   
-$EndComp
-$Comp
-L fda_2017.03-rescue:Conn_01x01 P115
-U 1 1 56588BF2
-P 3150 6550
-F 0 "P115" H 3150 6650 50  0000 C CNN
-F 1 "CONN_01X01" V 3250 6550 50  0000 C CNN
-F 2 "Mounting_Holes:MountingHole_3mm_Pad_Via" H 3150 6550 60  0001 C CNN
-F 3 "" H 3150 6550 60  0000 C CNN
-	1    3150 6550
-	0    1    1    0   
-$EndComp
 Text Notes 1600 6250 0    60   ~ 0
 Mounting-holes in corners of board\n3mm diameter\n5mm x 5mm in from board edge
 Text Notes 8750 2400 0    60   ~ 0
@@ -245,7 +200,7 @@ Wire Wire Line
 Wire Wire Line
 	3650 3550 5000 3550
 $Comp
-L awallin:ADA4899-1 U101
+L fda_2017.03-rescue:ADA4899-1-awallin U101
 U 1 1 567DBA7F
 P 4450 2650
 F 0 "U101" H 4650 2950 70  0000 C CNN
@@ -583,12 +538,6 @@ Wire Wire Line
 Wire Wire Line
 	2150 6300 2150 6350
 Connection ~ 1650 6300
-Wire Wire Line
-	2650 6300 2650 6350
-Connection ~ 2150 6300
-Wire Wire Line
-	3150 6300 3150 6350
-Connection ~ 2650 6300
 $Comp
 L fda_2017.03-rescue:C C106
 U 1 1 588C80AF
@@ -682,9 +631,7 @@ Wire Notes Line
 	6950 6500 6950 5550
 Text Notes 3850 3500 0    60   ~ 0
 Choose R106/R107 for 0 dB \noverall in-to-out gain
-Wire Notes Line
-	2500 6550 3400 6550
-Text Notes 2550 6900 0    60   ~ 0
+Text Notes 1350 7050 0    60   ~ 0
 Note: front-edge M3 mounting holes removed\nas of 2018-01 design revision (to make room for THT LEDs)
 Text Notes 9150 3700 0    60   ~ 0
 Overall Gain:\nInput Impedance:  ca 0 dB\nInput divider R102/R103: -0.04 dB\nU101 gain: +6.25 dB\nR201/202 divider: -6.06 dB\nU201 gain: +6.02 dB\noutput impedance: -6.04 dB\n\nTotal +0.12 dB
@@ -725,9 +672,27 @@ Wire Wire Line
 Wire Wire Line
 	1650 6300 2150 6300
 Wire Wire Line
-	2150 6300 2650 6300
-Wire Wire Line
-	2650 6300 3150 6300
-Wire Wire Line
 	6250 2650 6300 2650
+$Comp
+L Mechanical:MountingHole_Pad H101
+U 1 1 5E726732
+P 1650 6450
+F 0 "H101" H 1550 6407 50  0000 R CNN
+F 1 "MountingHole_Pad" H 1550 6498 50  0000 R CNN
+F 2 "MountingHole:MountingHole_3.2mm_M3_Pad_Via" H 1650 6450 50  0001 C CNN
+F 3 "~" H 1650 6450 50  0001 C CNN
+	1    1650 6450
+	-1   0    0    1   
+$EndComp
+$Comp
+L Mechanical:MountingHole_Pad H102
+U 1 1 5E726C94
+P 2150 6450
+F 0 "H102" H 2050 6407 50  0000 R CNN
+F 1 "MountingHole_Pad" H 2050 6498 50  0000 R CNN
+F 2 "MountingHole:MountingHole_3.2mm_M3_Pad_Via" H 2150 6450 50  0001 C CNN
+F 3 "~" H 2150 6450 50  0001 C CNN
+	1    2150 6450
+	-1   0    0    1   
+$EndComp
 $EndSCHEMATC

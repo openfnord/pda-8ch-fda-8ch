@@ -1,13 +1,12 @@
 EESchema Schematic File Version 4
-LIBS:fda_2017.03-cache
-EELAYER 26 0
+EELAYER 30 0
 EELAYER END
 $Descr A4 11693 8268
 encoding utf-8
 Sheet 9 10
-Title "Anders' Frequency Distribution Amplifier 2017.03"
+Title "Anders' Frequency Distribution Amplifier "
 Date "2017-01-28"
-Rev "2017.01"
+Rev "2020.02"
 Comp "Anders Wallin (anders.e.e.wallin \"at\" gmail.com)"
 Comment1 "not installed. C901, C902, C903, C904"
 Comment2 "FB: 1210-size FERRITE 2kOhm @ 100MHz"
@@ -39,7 +38,7 @@ $EndComp
 Text Notes 1700 4350 0    60   ~ 0
 Obsolete!\nFarnell 9621261 \nTDK  ZJYS51R5-2PT-01  \nObsolete!\n\nReplacement:\nSRF0905-100YCT-ND
 $Comp
-L awallin:CM-CHOKE T901
+L fda_2017.03-rescue:CM-CHOKE-awallin T901
 U 1 1 5658518C
 P 2100 3500
 F 0 "T901" H 2100 3750 70  0000 C CNN
@@ -71,20 +70,6 @@ Text Notes 3150 700  0    60   ~ 0
 suggested layout from datasheet
 Text Notes 4250 2450 0    60   ~ 0
 BNX025
-$Comp
-L awallin:BNX025_FILTER F901
-U 1 1 568423DF
-P 4200 3250
-F 0 "F901" H 4400 3050 60  0000 C CNN
-F 1 "BNX025_FILTER" H 4450 3200 60  0000 C CNN
-F 2 "awallinKiCadFootprints:FILTER_BNX025" H 4200 3250 60  0001 C CNN
-F 3 "" H 4200 3250 60  0000 C CNN
-F 4 "2494142" H 4450 3300 60  0000 C CNN "Farnell"
-	1    4200 3250
-	1    0    0    -1  
-$EndComp
-Wire Wire Line
-	4900 3550 4850 3550
 $Bitmap
 Pos 4250 2750
 Scale 1.000000
@@ -510,10 +495,6 @@ F 3 "" H 3800 3500 60  0000 C CNN
 	1    0    0    -1  
 $EndComp
 Wire Wire Line
-	4000 3700 4000 3550
-Wire Wire Line
-	4000 3300 4000 3400
-Wire Wire Line
 	3800 3350 3800 3300
 Connection ~ 3800 3300
 Wire Wire Line
@@ -798,15 +779,11 @@ Text GLabel 1000 3600 0    60   Input ~ 0
 Vin_GND
 Text GLabel 5950 3400 2    60   Input ~ 0
 LDO_IN_POS
-Wire Wire Line
-	4900 3650 4900 3550
-Wire Wire Line
-	4850 3400 5100 3400
 Text GLabel 6100 1700 0    60   Input ~ 0
 LDO_IN_POS
 Connection ~ 6250 1700
 $Comp
-L awallin:CM-CHOKE T902
+L fda_2017.03-rescue:CM-CHOKE-awallin T902
 U 1 1 56D58C70
 P 2100 5800
 F 0 "T902" H 2100 6050 70  0000 C CNN
@@ -834,20 +811,6 @@ $EndComp
 Wire Wire Line
 	1000 5700 1200 5700
 $Comp
-L awallin:BNX025_FILTER F902
-U 1 1 56D58C7E
-P 4200 5550
-F 0 "F902" H 4400 5350 60  0000 C CNN
-F 1 "BNX025_FILTER" H 4450 5500 60  0000 C CNN
-F 2 "awallinKiCadFootprints:FILTER_BNX025" H 4200 5550 60  0001 C CNN
-F 3 "" H 4200 5550 60  0000 C CNN
-F 4 "2494142" H 4200 5550 60  0000 C CNN "Farnell"
-	1    4200 5550
-	1    0    0    -1  
-$EndComp
-Wire Wire Line
-	4900 5850 4850 5850
-$Comp
 L fda_2017.03-rescue:C C902
 U 1 1 56D58C86
 P 2800 5800
@@ -873,10 +836,6 @@ F 3 "" H 3800 5800 60  0000 C CNN
 	1    3800 5800
 	1    0    0    -1  
 $EndComp
-Wire Wire Line
-	4000 6000 4000 5850
-Wire Wire Line
-	4000 5600 4000 5700
 Wire Wire Line
 	3800 5650 3800 5600
 Connection ~ 3800 5600
@@ -918,10 +877,6 @@ Text GLabel 1000 5900 0    60   Input ~ 0
 Vin_GND
 Text GLabel 5900 5700 2    60   Input ~ 0
 LDO_IN_NEG
-Wire Wire Line
-	4900 5950 4900 5850
-Wire Wire Line
-	4850 5700 5050 5700
 Text GLabel 6000 4050 0    60   Input ~ 0
 LDO_IN_NEG
 Connection ~ 6100 4050
@@ -938,7 +893,6 @@ F 3 "" H 5050 5950 60  0000 C CNN
 $EndComp
 Wire Wire Line
 	5050 5800 5050 5700
-Connection ~ 5050 5700
 $Comp
 L power:GND #PWR0101
 U 1 1 574DACB1
@@ -965,7 +919,6 @@ F 3 "" H 5100 3700 60  0000 C CNN
 $EndComp
 Wire Wire Line
 	5100 3550 5100 3400
-Connection ~ 5100 3400
 $Comp
 L power:GND #PWR0102
 U 1 1 574DB0ED
@@ -1008,7 +961,7 @@ COUT
 Text Notes 6200 4300 0    60   ~ 0
 CIN
 $Comp
-L awallin:LT3015 U2
+L fda_2017.03-rescue:LT3015-awallin U2
 U 1 1 586D1020
 P 7500 3800
 F 0 "U2" H 7500 3650 60  0000 C CNN
@@ -1025,7 +978,7 @@ Wire Wire Line
 	6850 4050 6850 5050
 Connection ~ 6850 4050
 $Comp
-L awallin:LT1963A U1
+L fda_2017.03-rescue:LT1963A-awallin U1
 U 1 1 586D156D
 P 7500 1450
 F 0 "U1" H 7650 950 60  0000 C CNN
@@ -8611,7 +8564,7 @@ Measured (typ.)\n+5.97 V
 Text Notes 10100 3800 0    60   ~ 0
 Meausred (typ.).\n-5.99V
 Text Notes 7000 6500 0    60   ~ 0
-Copyright Anders E. E. Wallin 2017.\n\nThis documentation describes Open Hardware and is licensed under the CERN OHL v. 1.2.\n\nYou may redistribute and modify this documentation under the terms of the\nCERN OHL v.1.2. (http://ohwr.org/cernohl). This documentation is distributed\nWITHOUT ANY EXPRESS OR IMPLIED WARRANTY, INCLUDING OF\nMERCHANTABILITY, SATISFACTORY QUALITY AND FITNESS FOR A\nPARTICULAR PURPOSE. Please see the CERN OHL v.1.2 for applicable conditions
+Copyright Anders E. E. Wallin 2017-2020.\n\nThis documentation describes Open Hardware and is licensed under the CERN OHL v. 1.2.\n\nYou may redistribute and modify this documentation under the terms of the\nCERN OHL v.1.2. (http://ohwr.org/cernohl). This documentation is distributed\nWITHOUT ANY EXPRESS OR IMPLIED WARRANTY, INCLUDING OF\nMERCHANTABILITY, SATISFACTORY QUALITY AND FITNESS FOR A\nPARTICULAR PURPOSE. Please see the CERN OHL v.1.2 for applicable conditions
 Wire Notes Line
 	6950 5600 11150 5600
 Wire Notes Line
@@ -8664,10 +8617,6 @@ Wire Wire Line
 Connection ~ 9900 2100
 Text Notes 8800 3200 0    60   ~ 0
 Through-hole LEDs e.g. SunLED "side look lamp"\n1497-1360-ND (red, 2V 20mA)\n1497-1358-ND (yellow, 2.1V 20mA)
-Wire Wire Line
-	3800 3300 4000 3300
-Wire Wire Line
-	3800 3700 4000 3700
 Wire Wire Line
 	2800 3300 3200 3300
 Wire Wire Line
@@ -8736,4 +8685,52 @@ Wire Wire Line
 	6250 1700 6950 1700
 Text Notes 750  6550 0    60   ~ 0
 PSU suggestion:\nXP Power EML15US09-S\nDigikey: 1470-2615-ND\n(two pcs, outputs in series for -Vin, GNDin, +Vin) 
+$Comp
+L Filter:BNX025 FL901
+U 1 1 5E706364
+P 4450 3400
+F 0 "FL901" H 4450 3725 50  0000 C CNN
+F 1 "BNX025" H 4450 3634 50  0000 C CNN
+F 2 "Filter:Filter_Murata_BNX025" H 4450 3200 50  0001 C CNN
+F 3 "https://www.murata.com/en-us/products/productdetail.aspx?cate=luNoiseSupprFilteBlockType&partno=BNX025H01%23" V 4425 3375 50  0001 C CNN
+	1    4450 3400
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	3800 3300 4050 3300
+Wire Wire Line
+	4050 3500 4050 3700
+Wire Wire Line
+	3800 3700 4050 3700
+Wire Wire Line
+	4850 3500 4900 3500
+Wire Wire Line
+	4900 3500 4900 3650
+Wire Wire Line
+	4850 3300 5100 3300
+Wire Wire Line
+	5100 3300 5100 3400
+Connection ~ 5100 3400
+$Comp
+L Filter:BNX025 FL902
+U 1 1 5E72BD52
+P 4400 5700
+F 0 "FL902" H 4400 6025 50  0000 C CNN
+F 1 "BNX025" H 4400 5934 50  0000 C CNN
+F 2 "Filter:Filter_Murata_BNX025" H 4400 5500 50  0001 C CNN
+F 3 "https://www.murata.com/en-us/products/productdetail.aspx?cate=luNoiseSupprFilteBlockType&partno=BNX025H01%23" V 4375 5675 50  0001 C CNN
+	1    4400 5700
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	4000 5800 4000 6000
+Wire Wire Line
+	4800 5600 5050 5600
+Wire Wire Line
+	5050 5600 5050 5700
+Connection ~ 5050 5700
+Wire Wire Line
+	4800 5800 4900 5800
+Wire Wire Line
+	4900 5800 4900 5950
 $EndSCHEMATC
