@@ -1,6 +1,5 @@
 EESchema Schematic File Version 4
-LIBS:PDA_2017.04-cache
-EELAYER 26 0
+EELAYER 30 0
 EELAYER END
 $Descr A4 11693 8268
 encoding utf-8
@@ -14,17 +13,6 @@ Comment2 ""
 Comment3 ""
 Comment4 ""
 $EndDescr
-$Comp
-L power:GND #PWR038
-U 1 1 56579586
-P 8100 3050
-F 0 "#PWR038" H 8100 2800 50  0001 C CNN
-F 1 "GND" H 8100 2900 50  0000 C CNN
-F 2 "" H 8100 3050 60  0000 C CNN
-F 3 "" H 8100 3050 60  0000 C CNN
-	1    8100 3050
-	1    0    0    -1  
-$EndComp
 $Comp
 L PDA_2017.04-rescue:R R401
 U 1 1 565795A5
@@ -90,17 +78,6 @@ Text Notes 1800 4050 0    60   ~ 0
 Obsolete:\nFarnell 9621261 \nTDK  ZJYS51R5-2PT-01  \n\nReplacement:\nBourns  SRF0905-100Y \nDigikey SRF0905-100YCT-ND\n"10µH @ 1kHz 2 Line Common Mode Choke Surface Mount 200 Ohms @ 20MHz 1.6A DCR 80 mOhm "
 Text Notes 2650 1550 0    60   ~ 0
 DC-supply
-$Comp
-L awallin:CM-CHOKE T401
-U 1 1 5658518C
-P 2600 2850
-F 0 "T401" H 2600 3100 70  0000 C CNN
-F 1 "CM-CHOKE" V 2450 2850 70  0000 C CNN
-F 2 "awallin:CM-CHOKE" H 2600 2850 60  0001 C CNN
-F 3 "" H 2600 2850 60  0000 C CNN
-	1    2600 2850
-	0    -1   1    0   
-$EndComp
 Text Notes 1550 2500 0    60   ~ 0
 9555986\nDO-214AC
 $Comp
@@ -114,8 +91,6 @@ F 3 "" H 1700 2750 60  0000 C CNN
 	1    1700 2750
 	-1   0    0    1   
 $EndComp
-Wire Wire Line
-	1850 2750 2100 2750
 Text GLabel 1400 2400 0    60   Input ~ 0
 Vin
 Text GLabel 1650 3100 0    60   Input ~ 0
@@ -151,34 +126,19 @@ F 3 "" H 7300 3000 60  0000 C CNN
 $EndComp
 Wire Wire Line
 	1500 2750 1550 2750
-Wire Wire Line
-	1800 2950 2100 2950
-$Comp
-L awallin:LT1963A U301
-U 1 1 586E1236
-P 8700 2500
-F 0 "U301" H 8850 2000 60  0000 C CNN
-F 1 "LT1963A" H 8700 2400 60  0000 C CNN
-F 2 "TO_SOT_Packages_SMD:TO-263-5Lead" H 8700 2500 60  0001 C CNN
-F 3 "" H 8700 2500 60  0001 C CNN
-	1    8700 2500
-	1    0    0    -1  
-$EndComp
 $Comp
 L power:GND #PWR039
 U 1 1 586E13C9
-P 8700 3650
-F 0 "#PWR039" H 8700 3400 50  0001 C CNN
-F 1 "GND" H 8700 3500 50  0000 C CNN
-F 2 "" H 8700 3650 60  0000 C CNN
-F 3 "" H 8700 3650 60  0000 C CNN
-	1    8700 3650
+P 8650 3250
+F 0 "#PWR039" H 8650 3000 50  0001 C CNN
+F 1 "GND" H 8650 3100 50  0000 C CNN
+F 2 "" H 8650 3250 60  0000 C CNN
+F 3 "" H 8650 3250 60  0000 C CNN
+	1    8650 3250
 	1    0    0    -1  
 $EndComp
 Wire Wire Line
-	8700 3550 8700 3650
-Wire Wire Line
-	9200 2850 9500 2850
+	8650 3150 8650 3250
 Wire Wire Line
 	9500 2850 9500 3200
 Wire Wire Line
@@ -186,8 +146,6 @@ Wire Wire Line
 Wire Wire Line
 	9750 3150 9750 3200
 Connection ~ 9750 3200
-Wire Wire Line
-	9200 2750 9750 2750
 Wire Wire Line
 	9750 2750 9750 2850
 Wire Wire Line
@@ -221,15 +179,9 @@ Wire Wire Line
 Wire Wire Line
 	9750 3600 9750 3550
 Wire Wire Line
-	8250 2950 8100 2950
-Wire Wire Line
-	8100 2950 8100 3050
-Wire Wire Line
 	8250 2850 8100 2850
 Wire Wire Line
 	8100 2850 8100 2750
-Wire Wire Line
-	5800 2750 7300 2750
 Wire Wire Line
 	7550 2750 7550 2850
 Connection ~ 8100 2750
@@ -256,17 +208,6 @@ Wire Wire Line
 Wire Wire Line
 	7300 3200 7300 3150
 Connection ~ 7450 3200
-$Comp
-L awallin:BNX025_FILTER F301
-U 1 1 586E1D3D
-P 5150 2600
-F 0 "F301" H 5350 2400 60  0000 C CNN
-F 1 "BNX025_FILTER" H 5400 2550 60  0000 C CNN
-F 2 "awallin:FILTER_BNX025" H 5150 2600 60  0001 C CNN
-F 3 "" H 5150 2600 60  0000 C CNN
-	1    5150 2600
-	1    0    0    -1  
-$EndComp
 Wire Wire Line
 	4950 2750 3100 2750
 Wire Wire Line
@@ -275,10 +216,6 @@ Wire Wire Line
 	3550 2900 3550 2950
 Wire Wire Line
 	3550 2950 3100 2950
-Wire Wire Line
-	5800 2900 7050 2900
-Wire Wire Line
-	7050 2900 7050 3200
 Connection ~ 7300 3200
 Connection ~ 7300 2750
 Text HLabel 10600 2750 2    60   Input ~ 0
@@ -409,4 +346,53 @@ Wire Wire Line
 	10450 3400 10450 3350
 Wire Wire Line
 	10450 2950 10450 2750
+$Comp
+L Regulator_Linear:LT1963AEQ U301
+U 1 1 5ED1F0F0
+P 8650 2850
+F 0 "U301" H 8650 3217 50  0000 C CNN
+F 1 "LT1963AEQ" H 8650 3126 50  0000 C CNN
+F 2 "Package_TO_SOT_SMD:TO-263-5_TabPin3" H 8650 2400 50  0001 C CNN
+F 3 "https://www.analog.com/media/en/technical-documentation/data-sheets/1963aff.pdf" H 8650 2300 50  0001 C CNN
+	1    8650 2850
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	9050 2850 9500 2850
+Wire Wire Line
+	9050 2750 9750 2750
+$Comp
+L Filter:BNX025 FL302
+U 1 1 5ED25A26
+P 5350 2850
+F 0 "FL302" H 5350 3175 50  0000 C CNN
+F 1 "BNX025" H 5350 3084 50  0000 C CNN
+F 2 "Filter:Filter_Murata_BNX025" H 5350 2650 50  0001 C CNN
+F 3 "https://www.murata.com/en-us/products/productdetail.aspx?cate=luNoiseSupprFilteBlockType&partno=BNX025H01%23" V 5325 2825 50  0001 C CNN
+	1    5350 2850
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	5750 2750 7300 2750
+Wire Wire Line
+	7050 3200 7050 2950
+Wire Wire Line
+	7050 2950 5750 2950
+$Comp
+L Device:EMI_Filter_LL_1423 FL301
+U 1 1 5ED2A059
+P 2900 2850
+F 0 "FL301" H 2900 3131 50  0000 C CNN
+F 1 "EMI_Filter_LL_1423" H 2900 3040 50  0000 C CNN
+F 2 "Filter:Filter_Bourns_SRF0905_6.0x9.2mm" H 2900 2600 50  0001 C CNN
+F 3 "~" V 2900 2890 50  0001 C CNN
+	1    2900 2850
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	1850 2750 2700 2750
+Wire Wire Line
+	1800 2950 2700 2950
+Wire Wire Line
+	4950 2950 4950 2900
 $EndSCHEMATC

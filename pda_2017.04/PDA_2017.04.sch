@@ -1,6 +1,5 @@
 EESchema Schematic File Version 4
-LIBS:PDA_2017.04-cache
-EELAYER 26 0
+EELAYER 30 0
 EELAYER END
 $Descr A4 11693 8268
 encoding utf-8
@@ -9,7 +8,7 @@ Title "Anders' Pulse Distribution Amplifier, 2017.04"
 Date "2017-01-27"
 Rev "2017.04"
 Comp "Anders Wallin (anders.e.e.wallin \"at\" gmail.com)"
-Comment1 ""
+Comment1 "2020-05-29 revise to use kicad standard library symbols"
 Comment2 ""
 Comment3 ""
 Comment4 ""
@@ -141,18 +140,7 @@ Wire Wire Line
 Connection ~ 1600 850 
 Text Notes 1450 1650 0    60   ~ 0
 Input Termination
-$Comp
-L awallin:LT1711 U102
-U 1 1 5665F4C7
-P 3300 2550
-F 0 "U102" H 3300 2550 60  0000 C CNN
-F 1 "LT1711" H 3850 2400 60  0000 C CNN
-F 2 "Housings_SSOP:MSOP-8_3x3mm_Pitch0.65mm" H 3300 2550 60  0001 C CNN
-F 3 "" H 3300 2550 60  0000 C CNN
-	1    3300 2550
-	1    0    0    -1  
-$EndComp
-Text Notes 3700 2850 0    60   ~ 0
+Text Notes 3150 3000 0    60   ~ 0
 msop8
 $Comp
 L power:GND #PWR03
@@ -190,8 +178,6 @@ $EndComp
 Wire Wire Line
 	4050 1550 4050 1500
 Wire Wire Line
-	3300 1500 3800 1500
-Wire Wire Line
 	3800 1550 3800 1500
 Connection ~ 4050 1500
 $Comp
@@ -212,8 +198,6 @@ Wire Wire Line
 Wire Wire Line
 	4050 1950 4050 1850
 Connection ~ 3950 1950
-Wire Wire Line
-	3300 1500 3300 1900
 Wire Wire Line
 	2600 2450 2800 2450
 Wire Wire Line
@@ -248,32 +232,20 @@ Wire Wire Line
 $Comp
 L power:GND #PWR06
 U 1 1 566611A7
-P 3300 3550
-F 0 "#PWR06" H 3300 3300 50  0001 C CNN
-F 1 "GND" H 3300 3400 50  0000 C CNN
-F 2 "" H 3300 3550 60  0000 C CNN
-F 3 "" H 3300 3550 60  0000 C CNN
-	1    3300 3550
+P 3000 2950
+F 0 "#PWR06" H 3000 2700 50  0001 C CNN
+F 1 "GND" H 3000 2800 50  0000 C CNN
+F 2 "" H 3000 2950 60  0000 C CNN
+F 3 "" H 3000 2950 60  0000 C CNN
+	1    3000 2950
 	1    0    0    -1  
 $EndComp
-Wire Wire Line
-	3400 3100 3400 3450
-Wire Wire Line
-	3300 3450 3400 3450
-Wire Wire Line
-	3300 3200 3300 3450
-Connection ~ 3300 3450
 Text Notes 1800 2550 0    60   ~ 0
 trigger level, ca 1.0 V
 Text GLabel 1500 2150 0    60   Input ~ 0
 VREF
 Wire Wire Line
 	1500 2150 1600 2150
-Wire Wire Line
-	3500 3450 3500 3050
-Connection ~ 3400 3450
-Wire Wire Line
-	3950 2500 5300 2500
 Wire Wire Line
 	1950 2750 1950 2650
 Connection ~ 1950 2650
@@ -342,8 +314,6 @@ Wire Wire Line
 Connection ~ 1050 4500
 Text GLabel 3250 4000 2    60   Input ~ 0
 VREF
-Wire Wire Line
-	2500 4000 3050 4000
 $Comp
 L PDA_2017.04-rescue:C C108
 U 1 1 56664FE6
@@ -374,12 +344,12 @@ Wire Wire Line
 $Comp
 L power:GND #PWR010
 U 1 1 566652BA
-P 2050 4700
-F 0 "#PWR010" H 2050 4450 50  0001 C CNN
-F 1 "GND" H 2050 4550 50  0000 C CNN
-F 2 "" H 2050 4700 60  0000 C CNN
-F 3 "" H 2050 4700 60  0000 C CNN
-	1    2050 4700
+P 2050 4350
+F 0 "#PWR010" H 2050 4100 50  0001 C CNN
+F 1 "GND" H 2050 4200 50  0000 C CNN
+F 2 "" H 2050 4350 60  0000 C CNN
+F 3 "" H 2050 4350 60  0000 C CNN
+	1    2050 4350
 	1    0    0    -1  
 $EndComp
 Text Notes 6950 2400 0    60   ~ 0
@@ -538,217 +508,87 @@ Wire Wire Line
 Wire Wire Line
 	1150 1600 1150 850 
 Connection ~ 1150 850 
-$Comp
-L awallin:IDT5PB1108 U104
-U 1 1 58E1BB6A
-P 5800 2400
-F 0 "U104" H 5850 1150 60  0000 C CNN
-F 1 "IDT5PB1108" H 5750 2400 60  0000 C CNN
-F 2 "Housings_SSOP:TSSOP-16_4.4x5mm_Pitch0.65mm" H 5800 2400 60  0001 C CNN
-F 3 "" H 5800 2400 60  0001 C CNN
-	1    5800 2400
-	1    0    0    -1  
-$EndComp
 Text Notes 550  900  0    60   ~ 0
 SMA
 Text Notes 550  1650 0    60   ~ 0
 BNC
 Wire Wire Line
-	2600 850  2600 1250
+	7050 1400 7050 2600
 Wire Wire Line
-	6450 2500 6300 2500
-Wire Wire Line
-	6300 2650 6600 2650
-Wire Wire Line
-	6300 2950 6950 2950
-Wire Wire Line
-	7050 3100 6300 3100
-Wire Wire Line
-	7050 1400 7050 3100
-Wire Wire Line
-	7150 2600 7150 3400
-Wire Wire Line
-	6300 3550 7400 3550
-Wire Wire Line
-	7400 3550 7400 3150
-Wire Wire Line
-	7400 3150 8600 3150
+	7150 2600 7150 2800
 $Comp
 L power:GND #PWR013
 U 1 1 58E38B89
-P 5100 3700
-F 0 "#PWR013" H 5100 3450 50  0001 C CNN
-F 1 "GND" H 5100 3550 50  0000 C CNN
-F 2 "" H 5100 3700 60  0000 C CNN
-F 3 "" H 5100 3700 60  0000 C CNN
-	1    5100 3700
+P 5700 3200
+F 0 "#PWR013" H 5700 2950 50  0001 C CNN
+F 1 "GND" H 5700 3050 50  0000 C CNN
+F 2 "" H 5700 3200 60  0000 C CNN
+F 3 "" H 5700 3200 60  0000 C CNN
+	1    5700 3200
 	1    0    0    -1  
 $EndComp
-Wire Wire Line
-	5300 3650 5100 3650
-Wire Wire Line
-	5100 3450 5100 3550
-Wire Wire Line
-	5300 3550 5100 3550
-Connection ~ 5100 3650
-Wire Wire Line
-	5300 3450 5100 3450
-Connection ~ 5100 3550
-Text GLabel 5150 2650 0    60   Input ~ 0
+Text GLabel 5150 2700 0    60   Input ~ 0
 +3V3
-Wire Wire Line
-	5300 2650 5150 2650
-Text GLabel 4500 2850 0    60   Input ~ 0
-+3V3
-Text GLabel 4500 2950 0    60   Input ~ 0
-+3V3
-Text GLabel 4500 3050 0    60   Input ~ 0
+Text GLabel 5100 900  0    60   Input ~ 0
 +3V3
 $Comp
 L PDA_2017.04-rescue:C C103
 U 1 1 58E3AB7E
-P 4700 3050
-F 0 "C103" H 4725 3150 50  0000 L CNN
-F 1 "100n" H 4725 2950 50  0000 L CNN
-F 2 "Capacitors_SMD:C_0805" H 4738 2900 50  0001 C CNN
-F 3 "" H 4700 3050 50  0001 C CNN
-	1    4700 3050
+P 5300 1100
+F 0 "C103" H 5325 1200 50  0000 L CNN
+F 1 "100n" H 5325 1000 50  0000 L CNN
+F 2 "Capacitors_SMD:C_0805" H 5338 950 50  0001 C CNN
+F 3 "" H 5300 1100 50  0001 C CNN
+	1    5300 1100
 	1    0    0    -1  
 $EndComp
 $Comp
 L PDA_2017.04-rescue:C C105
 U 1 1 58E3AC17
-P 4900 3150
-F 0 "C105" H 4925 3250 50  0000 L CNN
-F 1 "100n" H 4925 3050 50  0000 L CNN
-F 2 "Capacitors_SMD:C_0805" H 4938 3000 50  0001 C CNN
-F 3 "" H 4900 3150 50  0001 C CNN
-	1    4900 3150
+P 5550 1100
+F 0 "C105" H 5575 1200 50  0000 L CNN
+F 1 "100n" H 5575 1000 50  0000 L CNN
+F 2 "Capacitors_SMD:C_0805" H 5588 950 50  0001 C CNN
+F 3 "" H 5550 1100 50  0001 C CNN
+	1    5550 1100
 	1    0    0    -1  
 $EndComp
 $Comp
 L PDA_2017.04-rescue:C C109
 U 1 1 58E3ACB4
-P 5100 3250
-F 0 "C109" H 5125 3350 50  0000 L CNN
-F 1 "100n" H 5125 3150 50  0000 L CNN
-F 2 "Capacitors_SMD:C_0805" H 5138 3100 50  0001 C CNN
-F 3 "" H 5100 3250 50  0001 C CNN
-	1    5100 3250
+P 5800 1100
+F 0 "C109" H 5825 1200 50  0000 L CNN
+F 1 "100n" H 5825 1000 50  0000 L CNN
+F 2 "Capacitors_SMD:C_0805" H 5838 950 50  0001 C CNN
+F 3 "" H 5800 1100 50  0001 C CNN
+	1    5800 1100
 	1    0    0    -1  
 $EndComp
-Wire Wire Line
-	5300 3050 5100 3050
-Wire Wire Line
-	5100 3100 5100 3050
-Connection ~ 5100 3050
-Wire Wire Line
-	5300 2950 4900 2950
-Wire Wire Line
-	5300 2850 4700 2850
-Wire Wire Line
-	4700 2900 4700 2850
-Connection ~ 4700 2850
-Wire Wire Line
-	4900 3000 4900 2950
-Connection ~ 4900 2950
 $Comp
 L power:GND #PWR014
 U 1 1 58E3B13D
-P 4700 3450
-F 0 "#PWR014" H 4700 3200 50  0001 C CNN
-F 1 "GND" H 4700 3300 50  0000 C CNN
-F 2 "" H 4700 3450 60  0000 C CNN
-F 3 "" H 4700 3450 60  0000 C CNN
-	1    4700 3450
+P 5800 1350
+F 0 "#PWR014" H 5800 1100 50  0001 C CNN
+F 1 "GND" H 5800 1200 50  0000 C CNN
+F 2 "" H 5800 1350 60  0000 C CNN
+F 3 "" H 5800 1350 60  0000 C CNN
+	1    5800 1350
 	1    0    0    -1  
 $EndComp
-Wire Wire Line
-	4700 3200 4700 3300
-Wire Wire Line
-	4700 3400 5100 3400
-Wire Wire Line
-	4900 3300 4700 3300
-Connection ~ 4700 3400
-Connection ~ 4700 3300
 Text GLabel 4800 1500 2    60   Input ~ 0
 +3V3
 Text GLabel 1300 3700 2    60   Input ~ 0
 +3V3
-$Comp
-L awallin:LT1790 U101
-U 1 1 58E3E1F5
-P 2050 4000
-F 0 "U101" H 2050 4200 60  0000 C CNN
-F 1 "LT1790" H 2050 4300 60  0000 C CNN
-F 2 "TO_SOT_Packages_SMD:SOT-23-6" H 2050 4000 60  0001 C CNN
-F 3 "" H 2050 4000 60  0001 C CNN
-	1    2050 4000
-	1    0    0    -1  
-$EndComp
-Wire Wire Line
-	2050 4700 2050 4600
-Wire Wire Line
-	2000 4600 2050 4600
-Wire Wire Line
-	2000 4600 2000 4500
-Wire Wire Line
-	2100 4600 2100 4500
-Connection ~ 2050 4600
 Text Label 2650 4000 0    60   ~ 0
 1V25
-$Comp
-L awallin:BAT54S-SOT-23 D101
-U 1 1 58E3F029
-P 2950 1300
-F 0 "D101" H 3050 1250 60  0000 C CNN
-F 1 "BAT54S-SOT-23" H 3400 1350 60  0000 C CNN
-F 2 "TO_SOT_Packages_SMD:SOT-23" H 2950 1300 60  0001 C CNN
-F 3 "" H 2950 1300 60  0000 C CNN
-	1    2950 1300
-	1    0    0    1   
-$EndComp
-Wire Wire Line
-	2650 1250 2600 1250
-Connection ~ 2600 1250
-$Comp
-L power:GND #PWR015
-U 1 1 58E3F1DE
-P 2950 1750
-F 0 "#PWR015" H 2950 1500 50  0001 C CNN
-F 1 "GND" H 2950 1600 50  0000 C CNN
-F 2 "" H 2950 1750 60  0000 C CNN
-F 3 "" H 2950 1750 60  0000 C CNN
-	1    2950 1750
-	1    0    0    -1  
-$EndComp
-Wire Wire Line
-	2950 1750 2950 1650
-Text GLabel 3050 750  2    60   Input ~ 0
-+3V3
-Wire Wire Line
-	3050 750  2950 750 
-Wire Wire Line
-	2950 750  2950 850 
 Text GLabel 2900 5950 2    60   Input ~ 0
 +3V3
 Wire Wire Line
 	2900 5950 2700 5950
 Text Notes 2200 4400 0    60   ~ 0
 SOT23-6 
-Text Notes 5600 3800 0    60   ~ 0
+Text Notes 5750 2050 0    60   ~ 0
 TSSOP-16
-$Comp
-L awallin:LTC6993 U103
-U 1 1 58E4295F
-P 5150 4500
-F 0 "U103" H 5150 4700 60  0000 C CNN
-F 1 "LTC6993" H 5100 4800 60  0000 C CNN
-F 2 "TO_SOT_Packages_SMD:SOT-23-6" H 5150 4500 60  0001 C CNN
-F 3 "http://www.linear.com/docs/29726" H 5150 4500 60  0001 C CNN
-	1    5150 4500
-	1    0    0    -1  
-$EndComp
 $Comp
 L PDA_2017.04-rescue:C C110
 U 1 1 58E42BD4
@@ -773,55 +613,43 @@ F 3 "" H 6250 5500 50  0001 C CNN
 	1    6250 5500
 	1    0    0    -1  
 $EndComp
-Wire Wire Line
-	5550 4800 5850 4800
-Wire Wire Line
-	5850 4800 5850 5050
 $Comp
 L PDA_2017.04-rescue:R R106
 U 1 1 58E43191
-P 4500 5000
-F 0 "R106" V 4580 5000 50  0000 C CNN
-F 1 "300k" V 4500 5000 50  0000 C CNN
-F 2 "Resistors_SMD:R_0805" V 4430 5000 50  0001 C CNN
-F 3 "" H 4500 5000 50  0001 C CNN
-	1    4500 5000
+P 4600 4750
+F 0 "R106" V 4680 4750 50  0000 C CNN
+F 1 "300k" V 4600 4750 50  0000 C CNN
+F 2 "Resistors_SMD:R_0805" V 4530 4750 50  0001 C CNN
+F 3 "" H 4600 4750 50  0001 C CNN
+	1    4600 4750
 	1    0    0    -1  
 $EndComp
-Wire Wire Line
-	4650 4800 4500 4800
-Wire Wire Line
-	4500 4800 4500 4850
 $Comp
 L power:GND #PWR017
 U 1 1 58E43334
-P 4500 5250
-F 0 "#PWR017" H 4500 5000 50  0001 C CNN
-F 1 "GND" H 4500 5100 50  0000 C CNN
-F 2 "" H 4500 5250 50  0001 C CNN
-F 3 "" H 4500 5250 50  0001 C CNN
-	1    4500 5250
+P 4600 5000
+F 0 "#PWR017" H 4600 4750 50  0001 C CNN
+F 1 "GND" H 4600 4850 50  0000 C CNN
+F 2 "" H 4600 5000 50  0001 C CNN
+F 3 "" H 4600 5000 50  0001 C CNN
+	1    4600 5000
 	1    0    0    -1  
 $EndComp
 Wire Wire Line
-	4500 5250 4500 5150
+	4600 5000 4600 4900
 $Comp
 L power:GND #PWR018
 U 1 1 58E4348B
-P 4300 4650
-F 0 "#PWR018" H 4300 4400 50  0001 C CNN
-F 1 "GND" H 4300 4500 50  0000 C CNN
-F 2 "" H 4300 4650 50  0001 C CNN
-F 3 "" H 4300 4650 50  0001 C CNN
-	1    4300 4650
+P 5150 4750
+F 0 "#PWR018" H 5150 4500 50  0001 C CNN
+F 1 "GND" H 5150 4600 50  0000 C CNN
+F 2 "" H 5150 4750 50  0001 C CNN
+F 3 "" H 5150 4750 50  0001 C CNN
+	1    5150 4750
 	1    0    0    -1  
 $EndComp
-Wire Wire Line
-	4650 4600 4300 4600
-Wire Wire Line
-	4300 4600 4300 4650
-Text Notes 5000 5150 0    60   ~ 0
-LTC6993-4\nfalling-edge\nretriggerable
+Text Notes 4900 5350 0    60   ~ 0
+LTC6993-4\nSOT23-6 \nfalling-edge\nretriggerable
 Text Notes 5550 4300 0    60   ~ 0
 20mA max
 Wire Wire Line
@@ -857,7 +685,6 @@ Wire Wire Line
 	6250 5100 6250 5050
 Wire Wire Line
 	6250 4650 6250 4600
-Connection ~ 6250 4600
 Wire Wire Line
 	5850 5050 6250 5050
 Connection ~ 6250 5050
@@ -897,8 +724,6 @@ F 3 "" H 4100 4650 50  0001 C CNN
 	1    0    0    -1  
 $EndComp
 Wire Wire Line
-	4650 4400 4100 4400
-Wire Wire Line
 	4100 3800 4100 4400
 Connection ~ 4100 4400
 $Comp
@@ -916,8 +741,6 @@ Wire Wire Line
 	4100 4900 4100 4800
 Wire Wire Line
 	4100 3500 4100 2600
-Wire Wire Line
-	4100 2600 3950 2600
 $Comp
 L PDA_2017.04-rescue:LED D102
 U 1 1 58E47336
@@ -961,56 +784,38 @@ Wire Wire Line
 	6350 4400 6250 4400
 Text Notes 3700 6250 0    60   ~ 0
 R106, R107, R108 chosen for a suitable BLINK pulse for the LED\n\ndivcode 5, Ndiv = 32768\n\nt_out = N_div * (Rset / 50k) * 1us\nRset=300k gives ca 200 ms long BLINK
-Text Notes 4900 4150 0    60   ~ 0
-SOT23-6 
 Wire Wire Line
 	8600 1300 7300 1300
 Wire Wire Line
 	7300 1300 7300 2600
 Wire Wire Line
-	7300 2600 7150 2600
-Wire Wire Line
 	8600 1400 7050 1400
 Text Label 4450 2500 0    60   ~ 0
 1PPS_IN
-Text Label 6500 3400 0    60   ~ 0
+Text Label 6200 2800 0    60   ~ 0
 op1
-Wire Wire Line
-	7150 3400 6300 3400
-Text Label 6500 3100 0    60   ~ 0
+Text Label 6200 2600 0    60   ~ 0
 op2
-Text Label 6400 2500 0    60   ~ 0
+Text Label 6200 2200 0    60   ~ 0
 op3
 Wire Wire Line
 	8600 2000 6450 2000
 Wire Wire Line
-	6450 2000 6450 2500
-Text Label 6400 2650 0    60   ~ 0
+	6450 2000 6450 2200
+Text Label 6200 2300 0    60   ~ 0
 op4
 Wire Wire Line
 	8600 1900 6600 1900
 Wire Wire Line
-	6600 1900 6600 2650
-Text Label 6500 2950 0    60   ~ 0
+	6600 1900 6600 2300
+Text Label 6200 2500 0    60   ~ 0
 op5
 Wire Wire Line
-	8600 2500 6950 2500
-Wire Wire Line
-	6950 2500 6950 2950
-Wire Wire Line
 	8600 2600 7450 2600
-Wire Wire Line
-	7450 2600 7450 2800
-Wire Wire Line
-	7450 2800 6300 2800
-Text Label 6500 2800 0    60   ~ 0
+Text Label 6200 2400 0    60   ~ 0
 op6
 Wire Wire Line
 	8600 3050 7300 3050
-Wire Wire Line
-	7300 3050 7300 3250
-Wire Wire Line
-	7300 3250 6300 3250
 Text Label 3350 1500 0    60   ~ 0
 Vcomp
 Text Label 4100 2650 0    60   ~ 0
@@ -1029,8 +834,6 @@ Text Notes 6950 4100 0    60   ~ 0
 FRONT PANEL 1PPS LED\nmount standard SMD LED side-ways, or find side-output SMD LED(?)\nAlternative: thru-hole 100mil LED, e.g. digikey 1497-1359-ND
 Text Notes 1500 5600 0    60   ~ 0
 230VAC to 5VDC "brick" SMSP supply\nfor 3V3 low noise linear regulator
-Text Notes 3100 1100 0    60   ~ 0
-DNI\nprotection diodes not used on prototypes
 Text Notes 6950 6400 0    60   ~ 0
 Copyright Anders E. E. Wallin 2017.\n\nThis documentation describes Open Hardware and is licensed under the CERN OHL v. 1.2.\n\nYou may redistribute and modify this documentation under the terms of the\nCERN OHL v.1.2. (http://ohwr.org/cernohl). This documentation is distributed\nWITHOUT ANY EXPRESS OR IMPLIED WARRANTY, INCLUDING OF\nMERCHANTABILITY, SATISFACTORY QUALITY AND FITNESS FOR A\nPARTICULAR PURPOSE. Please see the CERN OHL v.1.2 for applicable conditions
 Wire Notes Line
@@ -1041,9 +844,9 @@ Wire Notes Line
 	11150 6450 6900 6450
 Wire Notes Line
 	6900 6450 6900 5500
-Text Label 6500 3550 0    60   ~ 0
+Text Label 6200 2900 0    60   ~ 0
 op8
-Text Label 6500 3250 0    60   ~ 0
+Text Label 6200 2700 0    60   ~ 0
 op7
 $Comp
 L PDA_2017.04-rescue:LED D103
@@ -1081,13 +884,7 @@ Wire Wire Line
 Wire Wire Line
 	2300 2650 2800 2650
 Wire Wire Line
-	3300 3450 3300 3550
-Wire Wire Line
-	3400 3450 3500 3450
-Wire Wire Line
 	1950 2650 2300 2650
-Wire Wire Line
-	1150 4000 1650 4000
 Wire Wire Line
 	900  4000 1150 4000
 Wire Wire Line
@@ -1107,27 +904,7 @@ Wire Wire Line
 Wire Wire Line
 	1150 850  1200 850 
 Wire Wire Line
-	5100 3650 5100 3700
-Wire Wire Line
-	5100 3550 5100 3650
-Wire Wire Line
-	5100 3050 4500 3050
-Wire Wire Line
-	4700 2850 4500 2850
-Wire Wire Line
-	4900 2950 4500 2950
-Wire Wire Line
-	4700 3400 4700 3450
-Wire Wire Line
-	4700 3300 4700 3400
-Wire Wire Line
-	2050 4600 2100 4600
-Wire Wire Line
-	2600 1250 2600 2450
-Wire Wire Line
 	6900 4600 6250 4600
-Wire Wire Line
-	6250 4600 5550 4600
 Wire Wire Line
 	6250 5050 6250 4950
 Wire Wire Line
@@ -1136,4 +913,191 @@ Wire Wire Line
 	6250 4400 5550 4400
 Wire Wire Line
 	6750 4400 6650 4400
+$Comp
+L Reference_Voltage:LT1790-1.25 U101
+U 1 1 5ED31A91
+P 2050 4000
+F 0 "U101" H 1901 4046 50  0000 R CNN
+F 1 "LT1790-1.25" H 1901 3955 50  0000 R CNN
+F 2 "Package_TO_SOT_SMD:TSOT-23-6" H 2050 3600 50  0001 C CNN
+F 3 "https://www.analog.com/media/en/technical-documentation/data-sheets/1790fc.pdf" H 1900 4250 50  0001 C CNN
+	1    2050 4000
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	2050 3700 2050 3650
+Wire Wire Line
+	2050 3650 1750 3650
+Wire Wire Line
+	1750 3650 1750 4000
+Wire Wire Line
+	1150 4000 1750 4000
+Wire Wire Line
+	2250 4000 3050 4000
+Wire Wire Line
+	2050 4300 2050 4350
+$Comp
+L Timer:LTC6993xS6-4 U103
+U 1 1 5ED5F5B3
+P 5150 4400
+F 0 "U103" H 5450 4650 50  0000 L CNN
+F 1 "LTC6993xS6-4" H 5400 4300 50  0000 L CNN
+F 2 "Package_TO_SOT_SMD:TSOT-23-6" H 5150 4000 50  0001 C CNN
+F 3 "https://www.analog.com/media/en/technical-documentation/data-sheets/69931234fc.pdf" H 5200 4500 50  0001 C CNN
+	1    5150 4400
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	5150 4750 5150 4700
+Wire Wire Line
+	4750 4500 4600 4500
+Wire Wire Line
+	4600 4500 4600 4600
+Wire Wire Line
+	4100 4400 4750 4400
+Text Label 5850 5050 0    60   ~ 0
+DIV
+Text Label 4550 4300 0    60   ~ 0
+DIV
+Wire Wire Line
+	4750 4300 4550 4300
+Wire Wire Line
+	6250 4600 5650 4600
+Wire Wire Line
+	5650 4600 5650 4050
+Wire Wire Line
+	5650 4050 5150 4050
+Wire Wire Line
+	5150 4050 5150 4100
+Connection ~ 6250 4600
+Wire Wire Line
+	2600 850  2600 2450
+$Comp
+L Comparator:LT1711xMS8 U102
+U 1 1 5ED974D3
+P 3100 2550
+F 0 "U102" H 3150 2200 50  0000 L CNN
+F 1 "LT1711xMS8" H 3150 2300 50  0000 L CNN
+F 2 "Package_SO:MSOP-8_3x3mm_P0.65mm" H 3100 2150 50  0001 C CNN
+F 3 "https://www.analog.com/media/en/technical-documentation/data-sheets/171112f.pdf" H 3100 2550 50  0001 C CNN
+	1    3100 2550
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	3000 1500 3000 2250
+Wire Wire Line
+	3000 1500 3800 1500
+Wire Wire Line
+	3000 2850 3000 2900
+Wire Wire Line
+	3100 2850 3100 2900
+Wire Wire Line
+	3100 2900 3000 2900
+Connection ~ 3000 2900
+Wire Wire Line
+	3000 2900 3000 2950
+$Comp
+L power:GND #PWR0101
+U 1 1 5EDB2DEA
+P 3200 2200
+F 0 "#PWR0101" H 3200 1950 50  0001 C CNN
+F 1 "GND" H 3200 2050 50  0000 C CNN
+F 2 "" H 3200 2200 60  0000 C CNN
+F 3 "" H 3200 2200 60  0000 C CNN
+	1    3200 2200
+	-1   0    0    1   
+$EndComp
+Wire Wire Line
+	3200 2250 3200 2200
+Wire Wire Line
+	3650 2600 3650 2450
+Wire Wire Line
+	3650 2450 3400 2450
+Wire Wire Line
+	3650 2600 4100 2600
+Wire Wire Line
+	3550 2500 3550 2650
+Wire Wire Line
+	3550 2650 3400 2650
+Wire Wire Line
+	3550 2500 5300 2500
+$Comp
+L Interface:5PB1108PGxx U104
+U 1 1 5EDDA513
+P 5700 2600
+F 0 "U104" H 5700 3381 50  0000 C CNN
+F 1 "5PB1108PGxx" H 5700 3290 50  0000 C CNN
+F 2 "Package_SO:TSSOP-16_4.4x5mm_P0.65mm" H 5700 1900 50  0001 C CNN
+F 3 "https://www.idt.com/document/dst/5pb11xx-datasheet" H 3300 3200 50  0001 C CNN
+	1    5700 2600
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	5700 3200 5700 3100
+Wire Wire Line
+	5700 2000 5700 1650
+Wire Wire Line
+	5700 1650 6100 1650
+Wire Wire Line
+	6100 900  5800 900 
+Wire Wire Line
+	6100 900  6100 1650
+Wire Wire Line
+	5300 950  5300 900 
+Connection ~ 5300 900 
+Wire Wire Line
+	5300 900  5100 900 
+Wire Wire Line
+	5550 950  5550 900 
+Connection ~ 5550 900 
+Wire Wire Line
+	5550 900  5300 900 
+Wire Wire Line
+	5800 950  5800 900 
+Connection ~ 5800 900 
+Wire Wire Line
+	5800 900  5550 900 
+Wire Wire Line
+	5800 1350 5800 1300
+Wire Wire Line
+	5550 1250 5550 1300
+Wire Wire Line
+	5550 1300 5800 1300
+Connection ~ 5800 1300
+Wire Wire Line
+	5800 1300 5800 1250
+Wire Wire Line
+	5300 1250 5300 1300
+Wire Wire Line
+	5300 1300 5550 1300
+Connection ~ 5550 1300
+Wire Wire Line
+	5300 2700 5150 2700
+Wire Wire Line
+	6100 2200 6450 2200
+Wire Wire Line
+	6100 2300 6600 2300
+Wire Wire Line
+	7300 2600 7150 2600
+Wire Wire Line
+	7450 2600 7450 2400
+Wire Wire Line
+	7450 2400 6100 2400
+Wire Wire Line
+	6100 2500 8600 2500
+Wire Wire Line
+	6100 2600 7050 2600
+Wire Wire Line
+	7300 3050 7300 2700
+Wire Wire Line
+	7300 2700 6100 2700
+Wire Wire Line
+	6100 2800 7150 2800
+Wire Wire Line
+	6100 2900 7150 2900
+Wire Wire Line
+	7150 2900 7150 3150
+Wire Wire Line
+	7150 3150 8600 3150
+NoConn ~ 2050 6000
 $EndSCHEMATC
