@@ -418,10 +418,8 @@ F 3 "" H 3600 1750 50  0001 C CNN
 $EndComp
 Wire Wire Line
 	3600 1750 3600 1650
-Text Notes 7250 1350 0    60   ~ 0
-Install either BNC or SMA output connector
-Text Notes 7050 3250 0    60   ~ 0
-Install either BNC or SMA output connector
+Text Notes 7500 1400 0    60   ~ 0
+Install either BNC or SMA output connector\nSMA, Farnell 2293854, Molex 73251-2200 right angle SMA\nBNC, Farnell 1076295, Amphenol B6252HB-NPP3G-50
 Text Notes 2350 1550 0    60   ~ 0
 Murata TZB4-B footprint
 Text Notes 2350 3450 0    60   ~ 0
@@ -491,7 +489,7 @@ Connection ~ 4550 1050
 Text Notes 950  3000 0    60   ~ 0
 Adjust C-trimmer for zero output-skew\nbetween channels.\noutput tunes ca 60-80 ps/pF\n10 pF trimmer-cap gives >500 ps tuning range which is suffificent
 Text Notes 6050 800  0    60   ~ 0
-9-16 on connector side of chip
+pins 9-16 on connector side of chip
 Wire Wire Line
 	6250 950  6250 1100
 Wire Wire Line

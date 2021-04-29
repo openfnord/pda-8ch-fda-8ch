@@ -18,7 +18,7 @@ L PDA_2017.04-rescue:R R401
 U 1 1 565795A5
 P 9750 3000
 F 0 "R401" V 9830 3000 50  0000 C CNN
-F 1 "3k92" V 9750 3000 50  0000 C CNN
+F 1 "6k8" V 9750 3000 50  0000 C CNN
 F 2 "Resistors_SMD:R_0805" V 9680 3000 30  0001 C CNN
 F 3 "" H 9750 3000 30  0000 C CNN
 	1    9750 3000
@@ -29,7 +29,7 @@ L PDA_2017.04-rescue:R R402
 U 1 1 565795DE
 P 9750 3400
 F 0 "R402" V 9830 3400 50  0000 C CNN
-F 1 "6k8" V 9750 3400 50  0000 C CNN
+F 1 "3k92" V 9750 3400 50  0000 C CNN
 F 2 "Resistors_SMD:R_0805" V 9680 3400 30  0001 C CNN
 F 3 "" H 9750 3400 30  0000 C CNN
 	1    9750 3400
@@ -74,12 +74,12 @@ F 3 "" H 2650 1800 60  0000 C CNN
 	1    2650 1800
 	-1   0    0    -1  
 $EndComp
-Text Notes 1800 4050 0    60   ~ 0
+Text Notes 2700 3800 0    60   ~ 0
 Obsolete:\nFarnell 9621261 \nTDK  ZJYS51R5-2PT-01  \n\nReplacement:\nBourns  SRF0905-100Y \nDigikey SRF0905-100YCT-ND\n"10µH @ 1kHz 2 Line Common Mode Choke Surface Mount 200 Ohms @ 20MHz 1.6A DCR 80 mOhm "
-Text Notes 2650 1550 0    60   ~ 0
-DC-supply
+Text Notes 2500 1450 0    60   ~ 0
+DC-supply\n9 VDC 'brick' AC/DC PSU: Digikey 1470-2615-ND, XP Power EML15US09-S\n\nIEC power entry module with switch and fuse\nFarnell  1430802, Shurter DD12.9121.111\nFuse drawer Farnell 1144906, Shurter 4301.1401
 Text Notes 1550 2500 0    60   ~ 0
-9555986\nDO-214AC
+Farnell 9555986, 	MBRA140T3G\n40V 1A shottky rectifier diode\nDO-214AC package
 $Comp
 L PDA_2017.04-rescue:D D401
 U 1 1 56585249
@@ -395,4 +395,10 @@ Wire Wire Line
 	1800 2950 2700 2950
 Wire Wire Line
 	4950 2950 4950 2900
+Text Notes 5000 2450 0    60   ~ 0
+Farnell 2494142\nMurata BNX025H01L\n
+Text Notes 7100 2700 0    60   ~ 0
+MAX +20 V
+Text Notes 9350 2700 0    60   ~ 0
+3.3 V
 $EndSCHEMATC
