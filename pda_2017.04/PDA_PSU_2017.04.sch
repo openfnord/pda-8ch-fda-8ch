@@ -378,17 +378,6 @@ Wire Wire Line
 	7050 3200 7050 2950
 Wire Wire Line
 	7050 2950 5750 2950
-$Comp
-L Device:EMI_Filter_LL_1423 FL301
-U 1 1 5ED2A059
-P 2900 2850
-F 0 "FL301" H 2900 3131 50  0000 C CNN
-F 1 "EMI_Filter_LL_1423" H 2900 3040 50  0000 C CNN
-F 2 "Filter:Filter_Bourns_SRF0905_6.0x9.2mm" H 2900 2600 50  0001 C CNN
-F 3 "~" V 2900 2890 50  0001 C CNN
-	1    2900 2850
-	1    0    0    -1  
-$EndComp
 Wire Wire Line
 	1850 2750 2700 2750
 Wire Wire Line
@@ -401,4 +390,15 @@ Text Notes 7100 2700 0    60   ~ 0
 MAX +20 V
 Text Notes 9350 2700 0    60   ~ 0
 3.3 V
+$Comp
+L Device:Filter_EMI_LL_1423 FL?
+U 1 1 608C214F
+P 2900 2850
+F 0 "FL?" H 2900 2525 50  0000 C CNN
+F 1 "Filter_EMI_LL_1423" H 2900 2616 50  0000 C CNN
+F 2 "Filter:Filter_Bourns_SRF0905_6.0x9.2mm" H 2900 2600 50  0001 C CNN
+F 3 "~" V 2900 2890 50  0001 C CNN
+	1    2900 2850
+	1    0    0    1   
+$EndComp
 $EndSCHEMATC
