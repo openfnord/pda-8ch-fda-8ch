@@ -1,4 +1,4 @@
-update=pe 30. huhtikuuta 2021 09.56.44
+update=pe 30. huhtikuuta 2021 10.00.16
 version=1
 last_client=kicad
 [pcbnew]
