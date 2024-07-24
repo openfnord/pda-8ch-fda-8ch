@@ -1,0 +1,15 @@
+---
+# SPDX-FileCopyrightText: 2024 CERN (home.cern)
+#
+# SPDX-License-Identifier: BSD-3-Clause
+
+version: '1.0.0'
+name: '1-to-8 Pulse and Frequency Distribution Amplifier'
+description: 'https://ohwr.org/project/pda-8ch-fda-8ch/wikis/home'
+website: 'https://ohwr.org/project/pda-8ch-fda-8ch'
+images:
+  - 'https://ohwr.org/project/pda-8ch-fda-8ch/uploads/b8ea4e7c908d7c36be5cd79b4ba3ca01/PDA_FDA_2017.07_assembled.jpg'
+documentation: 'https://ohwr.org/project/pda-8ch-fda-8ch/wikis'
+issues: 'https://ohwr.org/project/pda-8ch-fda-8ch/issues'
+newsfeed: 'https://ohwr.org/project/pda-8ch-fda-8ch/wikis/news'
+
